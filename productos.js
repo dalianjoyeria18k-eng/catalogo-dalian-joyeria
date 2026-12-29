@@ -4,7 +4,7 @@
    - precio: escribe el valor sin puntos, ej. "45000". Si lo dejas "" sale "Consultar precio".
    - estado: disponible | sobre_pedido | consultar. Si no se indica, se pide confirmar disponibilidad. agotado: true tiene prioridad.
    - fotos: rutas dentro de la carpeta img/. La primera es la principal.
-   - categoria: manillas | anillos | topos | aretes | pulseras | sets
+   - categoria: manillas | anillos | topos | aretes | pulseras | sets | dijes | conectores
    - whatsapp: el número principal recibe los pedidos de la web. correo: si lo dejas "" no se muestra.
    ========================================================= */
 
@@ -349,7 +349,9 @@ window.DALIAN_CATEGORIAS = {
   "topos": "Topos",
   "pulseras": "Pulseras",
   "aretes": "Candongas",
-  "sets": "Sets y combos"
+  "sets": "Sets y combos",
+  "dijes": "Dijes",
+  "conectores": "Conectores"
 };
 
 window.DALIAN_PRODUCTOS = [
@@ -397,6 +399,18 @@ window.DALIAN_PRODUCTOS = [
   {"codigo": "DS-01", "nombre": "Set Pasión", "categoria": "sets", "precio": "", "corta": "Manilla roja + topos marinero.", "descripcion": "El regalo perfecto: manilla de neopreno negro con tejido rojo y topos de eslabón marinero en oro laminado, en una caja de regalo.", "detalles": ["1 manilla + 1 par de topos", "Caja de regalo incluida"], "fotos": ["img/p08.jpg"], "nuevo": false, "agotado": false},
   {"codigo": "DS-02", "nombre": "Set Titán", "categoria": "sets", "precio": "", "corta": "Anillo + manilla a juego, para él.", "descripcion": "Anillo Titán y manilla a juego en tejido negro con balines diamantados en oro laminado. El combo ideal para él.", "detalles": ["1 anillo + 1 manilla", "Caja de regalo incluida"], "fotos": ["img/p21.jpg"], "nuevo": true, "agotado": false},
   {"codigo": "DS-03", "nombre": "Dúo Fénix & Ónix", "categoria": "sets", "precio": "", "corta": "Manillas de pareja: rojo y negro.", "descripcion": "Dos manillas que se complementan: Fénix Rojo y Ónix. Ideales para parejas, mejores amigos o hermanos.", "detalles": ["2 manillas", "2 cajas de regalo"], "fotos": ["img/p15.jpg"], "nuevo": false, "agotado": false}
+,
+  {"codigo":"DX-01","nombre":"Pieza Caballo y Herradura","categoria":"conectores","precio":"","corta":"Caballo dentro de una herradura dorada.","descripcion":"Pieza decorativa con motivo ecuestre y detalles en relieve.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/herradura.jpg","img/nuevas/herradura-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-02","nombre":"Conector Corona","categoria":"conectores","precio":"","corta":"Medallón circular con corona y dos argollas.","descripcion":"Medallón redondo con una corona en relieve, ideal para diseños de manilla con dos puntos de unión.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/corona.jpg","img/nuevas/corona-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-03","nombre":"Conector Virgen de Guadalupe","categoria":"conectores","precio":"","corta":"Medalla ovalada con figura religiosa.","descripcion":"Medalla de la Virgen de Guadalupe con borde decorativo y argollas laterales.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/guadalupe.jpg","img/nuevas/guadalupe-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-04","nombre":"Conector Billete Verde","categoria":"conectores","precio":"","corta":"Placa rectangular con detalles verdes.","descripcion":"Placa de diseño inspirado en un billete, con detalles de color verde y argollas laterales.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/placa.jpg","img/nuevas/placa-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-05","nombre":"Conector Cruz Verde","categoria":"conectores","precio":"","corta":"Cruz con detalles verdes y dos argollas.","descripcion":"Cruz con detalles brillantes de color verde y puntos de unión en ambos extremos.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/cruz.jpg","img/nuevas/cruz-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-06","nombre":"Conector Pato Azul","categoria":"conectores","precio":"","corta":"Figura de pato con bolsas y detalles azules.","descripcion":"Figura de pato con sombrero y bolsas, decorada con detalles azules y argollas laterales.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/pato-azul.jpg","img/nuevas/pato-azul-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DX-07","nombre":"Conector Pato Calavera Verde","categoria":"conectores","precio":"","corta":"Figura de pato con motivo de huesos y detalles verdes.","descripcion":"Diseño de pato con sombrero y motivo de huesos cruzados, detalles verdes y argollas laterales.","detalles":["Acabado dorado","Pieza individual, manilla no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/pato-verde.jpg","img/nuevas/pato-verde-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DJ-01","nombre":"Dije Pato Fortuna","categoria":"dijes","precio":"","corta":"Figura con bolsas y detalles multicolor.","descripcion":"Dije de pato con sombrero y bolsas de dinero, con detalles azules, rosados y claros.","detalles":["Acabado dorado","Pieza individual, cadena no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/pato-dije.jpg","img/nuevas/pato-dije-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DJ-02","nombre":"Dije Divino Niño","categoria":"dijes","precio":"","corta":"Figura religiosa de brazos abiertos.","descripcion":"Dije del Divino Niño con figura de brazos abiertos y acabado dorado.","detalles":["Acabado dorado","Pieza individual, cadena no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/nino.jpg","img/nuevas/nino-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DJ-03","nombre":"Dije Bolsa de Dinero Verde","categoria":"dijes","precio":"","corta":"Bolsa de dinero con detalles verdes.","descripcion":"Dije en forma de bolsa de dinero con signo de dólar dorado y detalles de color verde.","detalles":["Acabado dorado","Pieza individual, cadena no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/dinero.jpg","img/nuevas/dinero-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false},
+  {"codigo":"DJ-04","nombre":"Dije Arcángel","categoria":"dijes","precio":"","corta":"Figura alada con espada y detalles en relieve.","descripcion":"Dije con motivo de arcángel alado y espada, con acabado dorado.","detalles":["Acabado dorado","Pieza individual, cadena no incluida","Medidas y disponibilidad por confirmar"],"fotos":["img/nuevas/arcangel.jpg","img/nuevas/arcangel-detalle.jpg"],"nuevo":true,"estado":"consultar","agotado":false}
 ];
 
 /* PROMOS FIJAS: cambia titulo, oferta (escribe el precio donde dice $ ______) o condicion. activa: false la oculta. */

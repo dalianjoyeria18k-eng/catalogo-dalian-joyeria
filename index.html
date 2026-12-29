@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FAF8F4">
 <title>Dalian Joyería | Joyas en oro laminado en Cúcuta</title>
-<meta name="description" content="Descubre la colección de Dalian Joyería en Cúcuta: manillas, topos, anillos, pulseras y candongas en oro laminado. Personaliza tu joya, cotiza por WhatsApp y consulta nuestros domicilios y envíos nacionales.">
+<meta name="description" content="Descubre la colección de Dalian Joyería en Cúcuta: manillas, topos, anillos, pulseras, candongas, dijes y conectores en oro laminado. Personaliza tu joya, cotiza por WhatsApp y consulta nuestros domicilios y envíos nacionales.">
 <meta property="og:title" content="Dalian Joyería · Joyas en oro laminado en Cúcuta">
 <meta property="og:site_name" content="Dalian Joyería">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -476,7 +476,7 @@ body > header{z-index:55}
 .section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:20px}
 .section-heading h2{margin:0;font-size:clamp(25px,3.5vw,34px)}
 .text-link{font-size:12px;font-weight:600;color:var(--oro-osc);text-decoration:underline;text-underline-offset:4px}
-.category-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.category-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}
 .category-tile{border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:#faf7f2;text-align:center}
 .category-tile img{width:100%;aspect-ratio:1;object-fit:cover}
 .category-tile span{display:block;padding:12px 4px;font-size:13px;font-weight:600}
@@ -514,7 +514,7 @@ body > header{z-index:55}
 .service-copy .btn-oro{background:#8d652e;color:white}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8d652e;outline-offset:3px}
 #enviarPedido[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
-@media(max-width:1024px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:860px){.hero-editorial .hero-in{padding:34px 20px 40px;gap:28px}.hero-copy-line{margin:10px auto 16px}.hero-visual{height:350px}.hero-editorial h1{font-size:clamp(42px,8vw,60px)}.service-inner{grid-template-columns:1fr 1fr}.service-image{height:300px}.catalog-tools{grid-template-columns:1fr 1fr}.search-wrap{grid-column:1/-1}}
 @media(max-width:600px){body > header .nav{height:64px}body > header .links{top:64px}section[id]{scroll-margin-top:78px}.hero-editorial .hero-in{padding:28px 16px 35px;gap:25px}.hero-editorial h1{font-size:44px}.hero-editorial p{margin-bottom:18px;line-height:1.7}.hero-visual{height:285px}.hero-editorial .hero-datos{gap:8px 12px;margin-top:18px}.hero-editorial .hero-datos span{font-size:10px}.category-section,.featured-section{padding:28px 0}.category-grid{gap:8px}.category-tile span{font-size:11px;padding:9px 4px}.featured-grid,.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.featured-grid .card:last-child{display:none}.card .tx{padding:10px 9px}.card h3{font-size:14px;overflow-wrap:anywhere}.card .corta{display:none}.card .cod{font-size:9px}.card .stock{font-size:10px}.card .precio{font-size:14px}.card-action{font-size:11px;min-height:44px}.catalog-tools{padding:12px;gap:10px}.catalog-tools input,.catalog-tools select{font-size:13px}.filtros{gap:6px}.chip{padding:8px 12px;min-height:40px;letter-spacing:.04em}.section-heading h2{font-size:24px}.text-link{font-size:11px}.service-inner{grid-template-columns:1fr;gap:22px}.service-image{height:240px}.service-section{padding:36px 0}.ws-flot{width:48px;height:48px;right:12px;bottom:12px}.modal .gal-m img.prin{max-height:40vh;object-fit:contain;background:#eee4d6}.modal .info{padding:18px}.modal h3{font-size:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
@@ -649,7 +649,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
  .hero-pretitle{margin-bottom:14px}
  .hero-visual-secondary{bottom:11%}
  .hero-editorial .hero-datos{justify-content:center;margin-top:18px}
- .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
  .service-image{height:300px}
 }
 @media(max-width:600px){
@@ -960,6 +960,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
         <a href="#coleccion" data-cat="aretes" class="f-cat">Candongas</a>
         <a href="#coleccion" data-cat="sets" class="f-cat">Sets y combos</a>
         <a href="#coleccion" data-cat="pulseras" class="f-cat">Pulseras</a>
+        <a href="#coleccion" data-cat="dijes" class="f-cat">Dijes</a>
+        <a href="#coleccion" data-cat="conectores" class="f-cat">Conectores</a>
         <a href="#tejido">Cambio de tejido</a>
         <a href="#conocenos">Conoce Dalian</a>
       </div>
@@ -1089,7 +1091,7 @@ function grid(){
   $('#contadorProductos').textContent=lista.length? 'Viendo '+Math.min(limite,lista.length)+' de '+lista.length+' joyas':'0 joyas encontradas';
   $('#verMas').hidden=lista.length<=limite;$('#sinResultados').hidden=lista.length!==0;
 }
-const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02'};
+const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02',dijes:'DJ-03',conectores:'DX-03'};
 $('#categoryGrid').innerHTML=Object.entries(categoriasFoto).map(([k,cod])=>{const p=P.find(x=>x.codigo===cod);return p?`<a class="category-tile" href="#coleccion" data-category="${k}"><img src="${p.fotos[0]}" loading="lazy" alt=""><span>${CATS[k]}</span></a>`:'';}).join('');
 $('#featuredGrid').innerHTML=destacados.map(cod=>P.find(p=>p.codigo===cod)).filter(Boolean).map(p=>tarjeta(p,true)).join('');
 vincularTarjetas($('#featuredGrid'));
