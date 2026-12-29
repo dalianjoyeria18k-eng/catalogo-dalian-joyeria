@@ -1145,7 +1145,7 @@ document.addEventListener('keydown', e => {
 
 // bolsa (pedido)
 let bolsa = {};
-try { const guardada=JSON.parse(localStorage.getItem('dalian_bolsa') || '{}'); if(guardada&&typeof guardada==='object') for(const p of P){const cantidad=Number(guardada[p.codigo]);if(estado(p)!=='agotado'&&Number.isSafeInteger(cantidad)&&cantidad>0)bolsa[p.codigo]=Math.min(cantidad,99);} } catch(e){}
+try { const guardada=JSON.parse(localStorage.getItem('dalian_bolsa') || '{}'); if(guardada&&typeof guardada==='object') for(const p of P){const cantidad=Number(guardada[p.codigo] || 0)+(p.codigo==='DJ-07'&&Number.isSafeInteger(Number(guardada['DJ-08']))&&Number(guardada['DJ-08'])>0?Number(guardada['DJ-08']):0);if(estado(p)!=='agotado'&&Number.isSafeInteger(cantidad)&&cantidad>0)bolsa[p.codigo]=Math.min(cantidad,99);} } catch(e){}
 function guardar(){ try { localStorage.setItem('dalian_bolsa', JSON.stringify(bolsa)); } catch(e){} }
 let toastTimer; function toast(t,verPedido=false){const el=$('#toast');$('#toastTexto').textContent=t;$('#toastPedido').hidden=!verPedido;el.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('on'),verPedido?4500:2200);}
 function agregar(cod){ const prod=P.find(p=>p.codigo===cod); if(!prod||estado(prod)==='agotado')return; bolsa[cod] = Math.min(99,(bolsa[cod]||0)+1); guardar(); pintarBolsa(); toast('Agregado a tu pedido',true); }
@@ -1357,7 +1357,7 @@ else $('#listaPromos').innerHTML = PR.map(x => `
   </div></article>`).join('');
 
 filtros(); grid(); pintarBolsa(); pers();
-const inicial=new URLSearchParams(location.search).get('producto'); if(inicial&&P.some(p=>p.codigo===inicial))abrir(inicial);
+const codigoSolicitado=new URLSearchParams(location.search).get('producto'); const inicial=codigoSolicitado==='DJ-08'?'DJ-07':codigoSolicitado; if(inicial&&P.some(p=>p.codigo===inicial))abrir(inicial);
 })();
 </script>
 </body>
