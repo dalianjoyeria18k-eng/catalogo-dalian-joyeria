@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FAF8F4">
 <title>Dalian Joyería | Joyas en oro laminado en Cúcuta</title>
-<meta name="description" content="Descubre la colección de Dalian Joyería en Cúcuta: manillas, topos, anillos, pulseras, candongas, dijes y conectores en oro laminado. Personaliza tu joya, cotiza por WhatsApp y consulta nuestros domicilios y envíos nacionales.">
+<meta name="description" content="Descubre la colección de Dalian Joyería en Cúcuta: manillas, topos, anillos, pulseras, candongas, dijes y herrajes en oro laminado. Personaliza tu joya, cotiza por WhatsApp y consulta nuestros domicilios y envíos nacionales.">
 <meta property="og:title" content="Dalian Joyería · Joyas en oro laminado en Cúcuta">
 <meta property="og:site_name" content="Dalian Joyería">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -859,7 +859,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <p class="lead">Escoge los colores y el estilo. Te la tejemos a tu medida.</p>
       <div class="opc"><label>Color del hilo</label><div class="colores" id="cHilo"></div><small style="display:block;margin-top:8px;color:var(--gris);font-size:12.5px">¿Buscas otro color? Tenemos más: pregúntanos por WhatsApp.</small></div>
       <div class="opc"><label>Perlas de neopreno</label><div class="pill-set" id="cNeo"></div></div>
-      <div class="opc"><label>Dije central</label><div class="pill-set" id="cDije"></div></div>
+      <div class="opc"><label>Herraje central</label><div class="pill-set" id="cDije"></div></div>
       <div class="opc"><label for="medidaManilla">Contorno de muñeca (opcional)</label><input id="medidaManilla" type="number" min="5" max="40" step="0.5" inputmode="decimal" placeholder="Medida en centímetros"><small>Si aún no sabes tu medida, la acordamos contigo.</small></div><p class="resumen" id="resumen" aria-live="polite"></p>
       <a href="#" class="btn btn-ws" id="pedirPers">
         <svg class="i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
@@ -961,7 +961,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
         <a href="#coleccion" data-cat="sets" class="f-cat">Sets y combos</a>
         <a href="#coleccion" data-cat="pulseras" class="f-cat">Pulseras</a>
         <a href="#coleccion" data-cat="dijes" class="f-cat">Dijes</a>
-        <a href="#coleccion" data-cat="conectores" class="f-cat">Conectores</a>
+        <a href="#coleccion" data-cat="herrajes" class="f-cat">Herrajes</a>
         <a href="#tejido">Cambio de tejido</a>
         <a href="#conocenos">Conoce Dalian</a>
       </div>
@@ -1091,7 +1091,7 @@ function grid(){
   $('#contadorProductos').textContent=lista.length? 'Viendo '+Math.min(limite,lista.length)+' de '+lista.length+' joyas':'0 joyas encontradas';
   $('#verMas').hidden=lista.length<=limite;$('#sinResultados').hidden=lista.length!==0;
 }
-const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02',dijes:'DJ-03',conectores:'DX-03'};
+const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02',dijes:'DJ-03',herrajes:'DX-03'};
 $('#categoryGrid').innerHTML=Object.entries(categoriasFoto).map(([k,cod])=>{const p=P.find(x=>x.codigo===cod);return p?`<a class="category-tile" href="#coleccion" data-category="${k}"><img src="${p.fotos[0]}" loading="lazy" alt=""><span>${CATS[k]}</span></a>`:'';}).join('');
 $('#featuredGrid').innerHTML=destacados.map(cod=>P.find(p=>p.codigo===cod)).filter(Boolean).map(p=>tarjeta(p,true)).join('');
 vincularTarjetas($('#featuredGrid'));
@@ -1328,9 +1328,9 @@ $('#abrirNequi').addEventListener('click', e => {
 // personaliza
 const hilos = [['Negro','#111'],['Rojo','#c0272d'],['Verde','#1f9a4a'],['Gris','#8f9396'],['Dorado','#d4b06a'],['Azul','#1d3f8f'],['Blanco','#f4f1ea']];
 const neos = ['Negro mate','Rojo','Gris','Sin neopreno (solo balines)'];
-const dijes = ['Sin dije','San Benito','Virgen Milagrosa','Tío Rico'];
+const dijes = ['Sin herraje','San Benito','Virgen Milagrosa','Tío Rico'];
 const fotosHilo = {Negro:'img/sq10.jpg',Rojo:'img/sq03.jpg',Verde:'img/sq24.jpg',Gris:'img/sq17.jpg',Dorado:'img/sq13.jpg',Azul:'img/sq16.jpg',Blanco:'img/sq02.jpg'};
-let sel = {hilo:'Rojo', neo:'Negro mate', dije:'Sin dije'};
+let sel = {hilo:'Rojo', neo:'Negro mate', dije:'Sin herraje'};
 function pers(){
   $('#cHilo').innerHTML = hilos.map(([n,c]) => `<button class="col ${sel.hilo===n?'on':''}" style="background:${c}" title="${n}" aria-label="Hilo ${n}" aria-pressed="${sel.hilo===n}" data-h="${n}"></button>`).join('');
   $('#cNeo').innerHTML = neos.map(n => `<button class="pill ${sel.neo===n?'on':''}" aria-pressed="${sel.neo===n}" data-n="${n}">${n}</button>`).join('');
@@ -1339,7 +1339,7 @@ function pers(){
   document.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { sel.neo = b.dataset.n; pers(); });
   document.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { sel.dije = b.dataset.d; pers(); });
   $('#persImg').src = sel.dije==='San Benito' ? 'img/sq07.jpg' : sel.dije==='Virgen Milagrosa' ? 'img/sq19.jpg' : sel.dije==='Tío Rico' ? 'img/sq13.jpg' : fotosHilo[sel.hilo];
-  const medida=Number($('#medidaManilla').value); const medidaValida=medida>=5&&medida<=40; const txt = `Hilo ${sel.hilo.toLowerCase()}, ${sel.neo.startsWith('Sin neopreno')?'sin neopreno':'neopreno '+sel.neo.toLowerCase()}, balines diamantados en oro laminado${sel.dije==='Sin dije'?'':' y dije de '+sel.dije}${medidaValida?', contorno de muñeca de '+medida+' cm':''}.`;
+  const medida=Number($('#medidaManilla').value); const medidaValida=medida>=5&&medida<=40; const txt = `Hilo ${sel.hilo.toLowerCase()}, ${sel.neo.startsWith('Sin neopreno')?'sin neopreno':'neopreno '+sel.neo.toLowerCase()}, balines diamantados en oro laminado${sel.dije==='Sin herraje'?'':' y herraje de '+sel.dije}${medidaValida?', contorno de muñeca de '+medida+' cm':''}.`;
   $('#resumen').textContent = txt;
   $('#pedirPers').href = ws('¡Hola DALIAN! ✨ Quiero una manilla personalizada: ' + txt + ' ¿Me cotizas?');
   $('#pedirPers').target = '_blank'; $('#pedirPers').rel='noopener noreferrer';
