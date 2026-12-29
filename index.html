@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FAF8F4">
 <title>DALIAN Joyería · El lujo está en cada detalle</title>
-<meta name="description" content="Manillas, anillos y topos tejidos a mano con neopreno y balines diamantados en oro laminado. Haz tu pedido por WhatsApp.">
+<meta name="description" content="Descubre la colección de Dalian Joyería en Cúcuta: manillas, topos, anillos, pulseras y candongas en oro laminado. Personaliza tu joya, cotiza por WhatsApp y consulta nuestros domicilios y envíos nacionales.">
 <meta property="og:title" content="DALIAN Joyería">
-<meta property="og:description" content="Tejido a mano. Hecho para brillar.">
+<meta property="og:description" content="Joyas en oro laminado y manillas tejidas a mano en Cúcuta. Explora la colección y haz tu pedido por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
 <meta property="og:image" content="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/img/logo-dalian-transparente.png">
 <meta property="og:url" content="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/">
 <link rel="canonical" href="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/">
@@ -677,6 +679,48 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 }
 @media(max-width:360px){.hero-editorial h1{font-size:39px}.hero-editorial h1 em{white-space:normal}.section-heading h2{font-size:27px}.hero-visual-label{display:none}}
 
+
+/* Fases 2–6: navegación, fichas accesibles y compra móvil */
+.nav-buscar{display:grid;place-items:center;min-width:38px;height:44px;color:var(--texto)}
+.result-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0}
+.result-row .result-count{margin:0}
+.hide-stock{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--gris);cursor:pointer}
+.hide-stock input{accent-color:var(--oro-osc);width:16px;height:16px}
+.miniat .miniatura{border:1px solid transparent;padding:2px;border-radius:5px;flex:none}
+.miniat .miniatura img{opacity:.65;border-radius:3px;display:block}
+.miniat .miniatura.on{border-color:var(--oro-osc)}.miniat .miniatura.on img{opacity:1}
+.miniat{overflow-x:auto}
+.compartir-producto{font-size:12px;text-decoration:underline;text-underline-offset:3px;min-height:42px;color:var(--oro-osc)}
+.modal-abierto{overflow:hidden}
+.toast{display:flex;align-items:center;justify-content:center;gap:14px;border-radius:6px;width:max-content;max-width:calc(100% - 24px);bottom:20px;padding:12px 16px}
+.toast button{font-size:12px;text-decoration:underline;color:#fff;min-height:28px;white-space:nowrap}
+.toast:not(.on){pointer-events:none}
+.pedido-ayuda{font-size:12px;line-height:1.5;padding:12px 20px;color:var(--gris);background:#f0ebe2}
+#camposComuna{display:grid;gap:6px}
+.cant button{min-width:36px;min-height:36px}
+.personaliza-vista{position:relative}
+.personaliza-vista span{position:absolute;bottom:0;left:0;right:0;padding:8px 12px;font-size:11px;background:#fffcf8e8;color:var(--texto);text-align:center}
+#medidaManilla{display:block;width:100%;max-width:260px;min-height:44px;padding:10px 12px;border:1px solid #c8b9a4;border-radius:4px;background:white;font:inherit}
+.opc small{display:block;font-size:12px;color:var(--gris);margin-top:5px}
+.colores .col{min-width:40px;min-height:40px}
+@media(max-width:600px){
+  body>header .nav{padding-left:12px;padding-right:12px;gap:8px}
+  body>header .nav-der{gap:2px}
+  body>header .bolsa,body>header .menu-btn{padding:9px}
+  .nav-buscar{min-width:34px}
+  .featured-grid{display:grid;grid-auto-flow:column;grid-auto-columns:72%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin:0 -4px;padding-left:4px;padding-right:4px}
+  .featured-grid .card{scroll-snap-align:start}
+  .filtros{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:2px 0 8px;scrollbar-width:thin}
+  .filtros .chip{flex-shrink:0}
+  .card .stock{line-height:1.4;min-height:2.8em}
+  .drawer .fin{padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+  .catalog-tools #buscarJoyas,.catalog-tools select,.envio-direccion input,.envio-direccion select,#medidaManilla{font-size:16px}
+  .catalog-tools select{font-size:16px;min-width:0}
+  .pago-nequi small{line-height:1.6}
+  .toast{left:12px;right:68px;width:auto;transform:translateY(160px);bottom:12px}
+  .toast.on{transform:none}
+}
+
 </style>
 </head>
 <body>
@@ -698,6 +742,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <a href="#contacto">Contacto</a>
     </nav>
     <div class="nav-der">
+      <a class="nav-buscar" href="#coleccion" id="navBuscar" aria-label="Buscar joyas"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5" stroke-linecap="round"/></svg></a>
       <button class="bolsa" id="abrirBolsa" aria-label="Ver mi pedido">
         <svg class="i" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 15H5L4 7h3zm2 0h6V6a3 3 0 0 0-6 0v1zm-2.9 2 .8 11h10.2l.8-11H6.1z"/></svg>
         <span class="n" id="nBolsa">0</span>
@@ -763,7 +808,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div><label for="rangoPrecio">Precio</label><select id="rangoPrecio"><option value="todos">Todos los precios</option><option value="publicado">Con precio publicado</option><option value="menos100">Hasta $100.000</option><option value="mas100">Más de $100.000</option><option value="cotizar">Por cotizar</option></select></div>
       <div><label for="ordenCatalogo">Ordenar</label><select id="ordenCatalogo"><option value="destacados">Destacados</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option><option value="nombre">Nombre A–Z</option></select></div>
     </div>
-    <p id="contadorProductos" class="result-count" aria-live="polite"></p>
+    <div class="result-row"><p id="contadorProductos" class="result-count" aria-live="polite"></p><label class="hide-stock"><input id="ocultarAgotados" type="checkbox"> Ocultar agotados</label></div>
     <div class="grid" id="grid"></div>
     <div id="sinResultados" class="empty-results" hidden><h3>No encontramos esa joya</h3><p>Prueba otro nombre o limpia los filtros.</p><button class="btn btn-linea" id="limpiarFiltros">Limpiar filtros</button></div>
     <div class="center"><button class="btn btn-linea" id="verMas">Ver más joyas</button></div>
@@ -792,7 +837,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 
 <section class="sec" id="personaliza">
   <div class="wrap pers">
-    <div class="vista"><img id="persImg" src="img/sq03.jpg" alt="Vista de referencia de la manilla"></div>
+    <div class="vista personaliza-vista"><img id="persImg" src="img/sq03.jpg" alt="Vista de referencia de la manilla" loading="lazy"><span>Imagen de referencia; el diseño final se confirma por WhatsApp.</span></div>
     <div>
       <span class="eyebrow">Hecha para ti</span>
       <h2>Arma tu manilla</h2>
@@ -800,7 +845,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div class="opc"><label>Color del hilo</label><div class="colores" id="cHilo"></div><small style="display:block;margin-top:8px;color:var(--gris);font-size:12.5px">¿Buscas otro color? Tenemos más: pregúntanos por WhatsApp.</small></div>
       <div class="opc"><label>Perlas de neopreno</label><div class="pill-set" id="cNeo"></div></div>
       <div class="opc"><label>Dije central</label><div class="pill-set" id="cDije"></div></div>
-      <p class="resumen" id="resumen"></p>
+      <div class="opc"><label for="medidaManilla">Contorno de muñeca (opcional)</label><input id="medidaManilla" type="number" min="5" max="40" step="0.5" inputmode="decimal" placeholder="Medida en centímetros"><small>Si aún no sabes tu medida, la acordamos contigo.</small></div><p class="resumen" id="resumen" aria-live="polite"></p>
       <a href="#" class="btn btn-ws" id="pedirPers">
         <svg class="i" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
         Pedir mi diseño
@@ -912,6 +957,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <aside class="drawer" id="drawer" aria-label="Mi pedido" role="dialog" aria-modal="true" inert aria-hidden="true">
   <header><h3>MI PEDIDO</h3><button id="cerrarBolsa" style="color:#fff;font-size:24px" aria-label="Cerrar">×</button></header>
   <div class="items" id="items"></div>
+  <p id="pedidoAyuda" class="pedido-ayuda">Confirma tus piezas y el lugar de entrega. El valor definitivo se verifica por WhatsApp antes de pagar.</p>
   <div class="fin">
     <div class="envio-direccion">
       <label for="ciudadEntrega">Ciudad de entrega</label>
@@ -919,12 +965,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <label for="zonaEntrega">Barrio o zona de entrega</label>
       <input id="zonaEntrega" type="text" autocomplete="address-level3" list="barriosCucuta" maxlength="100" placeholder="Ej. Caobos, Centro, Atalaya">
       <datalist id="barriosCucuta"></datalist>
-      <label for="comunaEntrega">Comuna de entrega</label>
-      <select id="comunaEntrega"><option value="">Detectar automáticamente por barrio</option></select>
+      <div id="camposComuna"><label for="comunaEntrega">Comuna de entrega</label>
+      <select id="comunaEntrega"><option value="">Detectar automáticamente por barrio</option></select></div>
       <small id="comunaAyuda" aria-live="polite">Escribe tu barrio y confirma la comuna si hace falta.</small>
       <label for="direccionEntrega">Dirección exacta de entrega</label>
       <input id="direccionEntrega" type="text" autocomplete="street-address" maxlength="150" placeholder="Calle/carrera, número, torre y apto.">
-      <small>El domicilio se calcula según tu zona; verificaremos la dirección y el valor antes de confirmar el pago.</small>
+      <small>Los datos de entrega se incluyen en el mensaje de WhatsApp cuando decides enviarlo. Verificaremos la dirección y el valor antes de confirmar el pago.</small>
     </div>
     <div class="promo-primera">
       <label for="primeraCompra"><input type="checkbox" id="primeraCompra"> Es mi primera compra en Dalian (5%)</label>
@@ -946,7 +992,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
     </section>
   </div>
 </aside>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast"><span id="toastTexto" role="status" aria-live="polite"></span><button id="toastPedido" hidden>Ver pedido</button></div>
 
 <script src="productos.js"></script>
 <script>
@@ -1007,6 +1053,7 @@ function vincularTarjetas(contenedor){
 }
 function grid(){
   let lista=P.filter(p=>cat==='todos'||p.categoria===cat);
+  if($('#ocultarAgotados').checked)lista=lista.filter(p=>estado(p)!=='agotado');
   const q=normalizarTexto($('#buscarJoyas').value), rango=$('#rangoPrecio').value, orden=$('#ordenCatalogo').value;
   if(q) lista=lista.filter(p=>normalizarTexto([p.nombre,p.codigo,p.corta,CATS[p.categoria]].join(' ')).includes(q));
   if(rango==='publicado') lista=lista.filter(p=>p.precio);
@@ -1027,18 +1074,20 @@ $('#featuredGrid').innerHTML=destacados.map(cod=>P.find(p=>p.codigo===cod)).filt
 vincularTarjetas($('#featuredGrid'));
 document.querySelectorAll('[data-category],.f-cat').forEach(a=>a.onclick=e=>{e.preventDefault();$('#buscarJoyas').value='';$('#rangoPrecio').value='todos';seleccionarCategoria(a.dataset.category||a.dataset.cat,true);});
 $('#buscarJoyas').addEventListener('input',()=>{limite=12;grid();});
-['#rangoPrecio','#ordenCatalogo'].forEach(s=>$(s).addEventListener('change',()=>{limite=12;grid();}));
-$('#limpiarFiltros').onclick=()=>{$('#buscarJoyas').value='';$('#rangoPrecio').value='todos';$('#ordenCatalogo').value='destacados';seleccionarCategoria('todos');$('#buscarJoyas').focus();};
+['#rangoPrecio','#ordenCatalogo','#ocultarAgotados'].forEach(s=>$(s).addEventListener('change',()=>{limite=12;grid();}));
+$('#limpiarFiltros').onclick=()=>{$('#buscarJoyas').value='';$('#rangoPrecio').value='todos';$('#ordenCatalogo').value='destacados';$('#ocultarAgotados').checked=false;seleccionarCategoria('todos');$('#buscarJoyas').focus();};
+$('#navBuscar').onclick=e=>{e.preventDefault();cerrarMenu();$('#coleccion').scrollIntoView({behavior:'smooth'});$('#buscarJoyas').focus({preventScroll:true});};
 $('#verMas').onclick=()=>{const old=limite;limite+=12;grid();$('#grid').children[old]?.querySelector('button')?.focus({preventScroll:true});};
 
 // modal
 let focoAnteriorModal=null;
+const urlProducto=cod=>{const u=new URL(location.pathname,location.origin);u.searchParams.set("producto",cod);u.hash="coleccion";return u.href;};
 function abrir(cod){
   const p = P.find(x => x.codigo === cod); if(!p)return; focoAnteriorModal=document.activeElement;
   $('#modal').innerHTML = `
     <button class="cerrar" id="cerrarM" aria-label="Cerrar">×</button>
     <div class="gal-m"><img class="prin" id="prin" src="${p.fotos[0]}" alt="${p.nombre}">
-      ${p.fotos.length > 1 ? `<div class="miniat">${p.fotos.map((f,i)=>`<img src="${f}" class="${i?'':'on'}" alt="">`).join('')}</div>` : ''}</div>
+      ${p.fotos.length > 1 ? `<div class="miniat">${p.fotos.map((f,i)=>`<button type="button" class="miniatura ${i?'':'on'}" aria-label="Ver fotografía ${i+1}" aria-pressed="${i===0}" data-foto="${i}"><img src="${f}" alt=""></button>`).join('')}</div>` : ''}</div>
     <div class="info">
       <span class="eyebrow">${p.codigo} · ${CATS[p.categoria]||''}</span>
       <h3 id="tituloModal">${p.nombre}</h3>
@@ -1049,33 +1098,43 @@ function abrir(cod){
       <div class="acc">
         <button class="btn btn-oro" id="addM" ${estado(p)==='agotado'?'disabled':''}>${estado(p)==='agotado'?'Agotado':p.precio?'Agregar al pedido':'Agregar para cotizar'}</button>
         <a class="btn btn-ws" target="_blank" rel="noopener" href="${ws('¡Hola DALIAN! Me interesa: ' + p.nombre + ' (' + p.codigo + '). ¿Me das más información?')}">Preguntar por WhatsApp</a>
+        <button type="button" class="compartir-producto" id="compartirProducto">Copiar enlace de esta joya</button>
       </div>
     </div>`;
-  $('#capa').classList.add('on'); $('#cerrarM').focus({preventScroll:true});
+  $('#capa').classList.add('on'); document.body.classList.add('modal-abierto'); $('#cerrarM').focus({preventScroll:true});
   $('#cerrarM').onclick = cerrar;
   $('#addM').onclick = () => { agregar(cod); cerrar(); };
-  document.querySelectorAll('.miniat img').forEach(m => m.onclick = () => {
-    $('#prin').src = m.src; document.querySelectorAll('.miniat img').forEach(x=>x.classList.remove('on')); m.classList.add('on'); });
+  document.querySelectorAll('.miniat .miniatura').forEach(m=>m.onclick=()=>{ $('#prin').src=p.fotos[Number(m.dataset.foto)]; document.querySelectorAll('.miniat .miniatura').forEach(x=>{x.classList.toggle('on',x===m);x.setAttribute('aria-pressed',String(x===m));}); });
+  $('#compartirProducto').onclick=async()=>{const enlace=urlProducto(cod);try{await navigator.clipboard.writeText(enlace);toast('Enlace copiado');}catch(e){window.prompt('Copia el enlace de esta joya:',enlace);}};
 }
-function cerrar(){ if(!$('#capa').classList.contains('on'))return; $('#capa').classList.remove('on'); focoAnteriorModal?.focus({preventScroll:true}); }
+function cerrar(){ if(!$('#capa').classList.contains('on'))return; $('#capa').classList.remove('on'); document.body.classList.remove('modal-abierto'); focoAnteriorModal?.focus({preventScroll:true}); }
 $('#capa').onclick = e => { if (e.target.id === 'capa') cerrar(); };
-document.addEventListener('keydown', e => { if (e.key === 'Escape'){ cerrar(); cerrarCarrito(); cerrarMenu(); } });
+document.addEventListener('keydown', e => {
+  if(e.key==='Escape'){cerrar();cerrarCarrito();cerrarMenu();return;}
+  if(e.key!=='Tab')return;
+  const panel=$('#drawer').classList.contains('on')?$('#drawer'):$('#capa').classList.contains('on')?$('#modal'):null;
+  if(!panel)return;
+  const controles=[...panel.querySelectorAll('button:not([disabled]),a[href]:not([aria-disabled="true"]),input:not([disabled]),select:not([disabled]),[tabindex="0"]')].filter(el=>el.getClientRects().length>0&&el.tabIndex>=0);
+  if(!controles.length){e.preventDefault();return;}
+  const primero=controles[0],ultimo=controles[controles.length-1];
+  if(!panel.contains(document.activeElement)||(e.shiftKey&&document.activeElement===primero)||(!e.shiftKey&&document.activeElement===ultimo)){e.preventDefault();(e.shiftKey?ultimo:primero).focus();}
+});
 
 // bolsa (pedido)
 let bolsa = {};
-try { bolsa = JSON.parse(localStorage.getItem('dalian_bolsa') || '{}'); } catch(e){}
+try { const guardada=JSON.parse(localStorage.getItem('dalian_bolsa') || '{}'); if(guardada&&typeof guardada==='object') for(const p of P){const cantidad=Number(guardada[p.codigo]);if(estado(p)!=='agotado'&&Number.isSafeInteger(cantidad)&&cantidad>0)bolsa[p.codigo]=Math.min(cantidad,99);} } catch(e){}
 function guardar(){ try { localStorage.setItem('dalian_bolsa', JSON.stringify(bolsa)); } catch(e){} }
-function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(()=>el.classList.remove('on'), 1800); }
-function agregar(cod){ const prod=P.find(p=>p.codigo===cod); if(!prod||estado(prod)==='agotado')return; bolsa[cod] = (bolsa[cod]||0) + 1; guardar(); pintarBolsa(); toast('Agregado a tu pedido ✦'); }
+let toastTimer; function toast(t,verPedido=false){const el=$('#toast');$('#toastTexto').textContent=t;$('#toastPedido').hidden=!verPedido;el.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('on'),verPedido?4500:2200);}
+function agregar(cod){ const prod=P.find(p=>p.codigo===cod); if(!prod||estado(prod)==='agotado')return; bolsa[cod] = Math.min(99,(bolsa[cod]||0)+1); guardar(); pintarBolsa(); toast('Agregado a tu pedido',true); }
 function pintarBolsa(){
   const cods = Object.keys(bolsa).filter(c => P.find(p=>p.codigo===c));
   $('#nBolsa').textContent = cods.reduce((s,c)=>s+bolsa[c],0);
   $('#items').innerHTML = cods.length ? cods.map(c => { const p = P.find(x=>x.codigo===c); return `
     <div class="it"><img src="${p.fotos[0]}" alt=""><div class="nm">${p.nombre}<small>${p.codigo}${p.precio?' · '+fmt(p.precio):''}</small></div>
-    <div class="cant"><button data-m="${c}">−</button><span>${bolsa[c]}</span><button data-p="${c}">+</button></div></div>`; }).join('')
+    <div class="cant"><button data-m="${c}" aria-label="Quitar una unidad de ${p.nombre}">−</button><span aria-label="Cantidad">${bolsa[c]}</span><button data-p="${c}" aria-label="Agregar una unidad de ${p.nombre}">+</button></div></div>`; }).join('')
     : '<p class="vacio">Tu pedido está vacío.<br>Agrega piezas desde la colección.</p>';
   document.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { const c=b.dataset.m; bolsa[c]--; if(bolsa[c]<=0) delete bolsa[c]; guardar(); pintarBolsa(); });
-  document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { bolsa[b.dataset.p]++; guardar(); pintarBolsa(); });
+  document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { bolsa[b.dataset.p]=Math.min(99,bolsa[b.dataset.p]+1); guardar(); pintarBolsa(); });
   // Promociones limitadas a las referencias con costos y rentabilidad verificados.
   const productosPromo = new Set(window.DALIAN_PRODUCTOS_PROMO || []);
   let subtotal = 0, subtotalPromo = 0, unidadesPromo = 0, haySinPrecio = false;
@@ -1099,6 +1158,7 @@ function pintarBolsa(){
   const direccion = $('#direccionEntrega').value.trim();
   const normalizar = str => String(str || '').trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[.,]/g, '').replace(/\s+/g, ' ').toLowerCase();
   const enCucuta = ['cucuta','san jose de cucuta'].includes(normalizar(ciudad));
+  $('#camposComuna').hidden=!enCucuta; $('#comunaEntrega').disabled=!enCucuta;
   const barriosComuna = window.DALIAN_BARRIOS_POR_COMUNA || {};
   const aliasBarrios = window.DALIAN_ALIAS_BARRIOS || {};
   const comunasEncontradas = Object.entries(barriosComuna).filter(([comuna, nombres]) =>
@@ -1107,11 +1167,11 @@ function pintarBolsa(){
     const alias = Object.entries(aliasBarrios).find(([nombre]) => normalizar(nombre) === normalizar(zona));
     if (alias) comunasEncontradas.push(Number(alias[1]));
   }
-  const comunaManual = Number($('#comunaEntrega').value) || null;
+  const comunaManual = enCucuta ? Number($('#comunaEntrega').value) || null : null;
   // Impide utilizar una comuna que no coincida con un barrio registrado.
   // Si el barrio no consta en la base, toda estimación queda sujeta a verificación.
   const comunaIncompatible = Boolean(comunaManual && comunasEncontradas.length && !comunasEncontradas.includes(comunaManual));
-  const comuna = comunaIncompatible ? null : (comunaManual || (comunasEncontradas.length === 1 ? comunasEncontradas[0] : null));
+  const comuna = !enCucuta||comunaIncompatible ? null : (comunaManual || (comunasEncontradas.length === 1 ? comunasEncontradas[0] : null));
   const tarifasComuna = window.DALIAN_TARIFAS_POR_COMUNA || {};
   const tarifa = tarifasComuna[comuna];
   const domicilio = enCucuta && zona && comuna && Number.isFinite(Number(tarifa)) && Number(tarifa) >= 0
@@ -1121,8 +1181,8 @@ function pintarBolsa(){
   const envioGratis = enCucuta && unidadesPromo >= 3;
   const domicilioCobrado = domicilio === null ? null : (envioGratis ? 0 : domicilio);
   const ayuda = $('#comunaAyuda');
-  if (!zona) ayuda.textContent = 'Escribe tu barrio para identificar la comuna y la tarifa.';
-  else if (!enCucuta) ayuda.textContent = 'Las tarifas automáticas son solo para Cúcuta. Te cotizamos el envío por WhatsApp.';
+  if (!enCucuta) ayuda.textContent = 'Las tarifas automáticas son solo para Cúcuta. Te cotizamos el envío por WhatsApp.';
+  else if (!zona) ayuda.textContent = 'Escribe tu barrio para identificar la comuna y la tarifa.';
   else if (comunaIncompatible) ayuda.textContent = 'El barrio indicado no coincide con esa comuna. Corrígela para calcular el domicilio.';
   else if (comunaManual && !comunasEncontradas.length) ayuda.textContent = 'Comuna ' + comunaManual + ' seleccionada: tarifa provisional, sujeta a verificar la dirección.';
   else if (comunaManual) ayuda.textContent = 'Comuna ' + comunaManual + ' seleccionada. Verificaremos la dirección antes de cobrar.';
@@ -1223,6 +1283,7 @@ function cerrarCarrito(){
   document.documentElement.style.scrollBehavior = scrollAnterior; $('#abrirBolsa').focus({preventScroll:true});
 }
 $('#abrirBolsa').onclick = abrirCarrito;
+$('#toastPedido').onclick=()=>{$('#toast').classList.remove('on');cerrar();abrirCarrito();};
 $('#cerrarBolsa').onclick = cerrarCarrito;
 $('#fondoCarrito').onclick = cerrarCarrito;
 ['#ciudadEntrega','#zonaEntrega','#direccionEntrega'].forEach(sel => $(sel).addEventListener('input', pintarBolsa));
@@ -1248,18 +1309,20 @@ const dijes = ['Sin dije','San Benito','Virgen Milagrosa','Tío Rico'];
 const fotosHilo = {Negro:'img/sq10.jpg',Rojo:'img/sq03.jpg',Verde:'img/sq24.jpg',Gris:'img/sq17.jpg',Dorado:'img/sq13.jpg',Azul:'img/sq16.jpg',Blanco:'img/sq02.jpg'};
 let sel = {hilo:'Rojo', neo:'Negro mate', dije:'Sin dije'};
 function pers(){
-  $('#cHilo').innerHTML = hilos.map(([n,c]) => `<button class="col ${sel.hilo===n?'on':''}" style="background:${c}" title="${n}" aria-label="Hilo ${n}" data-h="${n}"></button>`).join('');
-  $('#cNeo').innerHTML = neos.map(n => `<button class="pill ${sel.neo===n?'on':''}" data-n="${n}">${n}</button>`).join('');
-  $('#cDije').innerHTML = dijes.map(n => `<button class="pill ${sel.dije===n?'on':''}" data-d="${n}">${n}</button>`).join('');
+  $('#cHilo').innerHTML = hilos.map(([n,c]) => `<button class="col ${sel.hilo===n?'on':''}" style="background:${c}" title="${n}" aria-label="Hilo ${n}" aria-pressed="${sel.hilo===n}" data-h="${n}"></button>`).join('');
+  $('#cNeo').innerHTML = neos.map(n => `<button class="pill ${sel.neo===n?'on':''}" aria-pressed="${sel.neo===n}" data-n="${n}">${n}</button>`).join('');
+  $('#cDije').innerHTML = dijes.map(n => `<button class="pill ${sel.dije===n?'on':''}" aria-pressed="${sel.dije===n}" data-d="${n}">${n}</button>`).join('');
   document.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { sel.hilo = b.dataset.h; pers(); });
   document.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { sel.neo = b.dataset.n; pers(); });
   document.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { sel.dije = b.dataset.d; pers(); });
   $('#persImg').src = sel.dije==='San Benito' ? 'img/sq07.jpg' : sel.dije==='Virgen Milagrosa' ? 'img/sq19.jpg' : sel.dije==='Tío Rico' ? 'img/sq13.jpg' : fotosHilo[sel.hilo];
-  const txt = `Hilo ${sel.hilo.toLowerCase()}, neopreno ${sel.neo.toLowerCase()}, balines diamantados en oro laminado${sel.dije==='Sin dije'?'':' y dije de '+sel.dije}.`;
+  const medida=Number($('#medidaManilla').value); const medidaValida=medida>=5&&medida<=40; const txt = `Hilo ${sel.hilo.toLowerCase()}, ${sel.neo.startsWith('Sin neopreno')?'sin neopreno':'neopreno '+sel.neo.toLowerCase()}, balines diamantados en oro laminado${sel.dije==='Sin dije'?'':' y dije de '+sel.dije}${medidaValida?', contorno de muñeca de '+medida+' cm':''}.`;
   $('#resumen').textContent = txt;
   $('#pedirPers').href = ws('¡Hola DALIAN! ✨ Quiero una manilla personalizada: ' + txt + ' ¿Me cotizas?');
-  $('#pedirPers').target = '_blank';
+  $('#pedirPers').target = '_blank'; $('#pedirPers').rel='noopener noreferrer';
 }
+
+$('#medidaManilla').addEventListener('input',pers);
 
 // promos
 const PR = (window.DALIAN_PROMOS || []).filter(x => x.activa !== false);
@@ -1271,6 +1334,7 @@ else $('#listaPromos').innerHTML = PR.map(x => `
   </div></article>`).join('');
 
 filtros(); grid(); pintarBolsa(); pers();
+const inicial=new URLSearchParams(location.search).get('producto'); if(inicial&&P.some(p=>p.codigo===inicial))abrir(inicial);
 })();
 </script>
 </body>
