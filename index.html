@@ -1091,7 +1091,7 @@ function grid(){
   $('#contadorProductos').textContent=lista.length? 'Viendo '+Math.min(limite,lista.length)+' de '+lista.length+' joyas':'0 joyas encontradas';
   $('#verMas').hidden=lista.length<=limite;$('#sinResultados').hidden=lista.length!==0;
 }
-const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02',dijes:'DJ-07',herrajes:'DX-08'};
+const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-04',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02',dijes:'DJ-07',herrajes:'DX-08'};
 $('#categoryGrid').innerHTML=Object.entries(categoriasFoto).map(([k,cod])=>{const p=P.find(x=>x.codigo===cod);return p?`<a class="category-tile" href="#coleccion" data-category="${k}"><img src="${p.fotos[0]}" loading="lazy" alt=""><span>${CATS[k]}</span></a>`:'';}).join('');
 $('#featuredGrid').innerHTML=destacados.map(cod=>P.find(p=>p.codigo===cod)).filter(Boolean).map(p=>tarjeta(p,true)).join('');
 vincularTarjetas($('#featuredGrid'));
