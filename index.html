@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF8F4">
 <title>DALIAN Joyería · El lujo está en cada detalle</title>
 <meta name="description" content="Manillas, anillos y topos tejidos a mano con neopreno y balines diamantados en oro laminado. Haz tu pedido por WhatsApp.">
 <meta property="og:title" content="DALIAN Joyería">
 <meta property="og:description" content="Tejido a mano. Hecho para brillar.">
-<meta property="og:image" content="img/logo-dalian-transparente.png">
+<meta property="og:image" content="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/img/logo-dalian-transparente.png">
+<meta property="og:url" content="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/">
+<link rel="canonical" href="https://dalianjoyeria18k-eng.github.io/catalogo-dalian-joyeria/">
 <link rel="icon" href="img/emblema-dalian-transparente.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -448,6 +451,232 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 .drawer .items{flex:none;overflow:visible}
 .drawer .fin{flex:none;padding-bottom:calc(20px + env(safe-area-inset-bottom, 0px))}
 @media (max-width:600px){.drawer{width:100%}.drawer header{padding:14px 18px}.drawer .items{padding:10px 18px}.drawer .fin{padding-left:18px;padding-right:18px}}
+
+/* Etapa 1 · navegación y compra editorial */
+html,body{overflow-x:clip}
+section[id]{scroll-margin-top:92px}
+body > header{z-index:55}
+.hero-editorial .hero-in{min-height:0;padding:44px 30px 52px;gap:clamp(30px,5vw,70px)}
+.hero-editorial h1{font-size:clamp(48px,5.4vw,76px)}
+.hero-copy-line{margin:16px 0 22px}
+.hero-visual{height:475px}
+.hero-editorial .hero-datos{margin-top:24px;padding-top:16px}
+.category-section,.featured-section{background:#fff;padding:46px 0}
+.featured-section{padding-top:14px;border-bottom:1px solid var(--linea)}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:20px}
+.section-heading h2{margin:0;font-size:clamp(25px,3.5vw,34px)}
+.text-link{font-size:12px;font-weight:600;color:var(--oro-osc);text-decoration:underline;text-underline-offset:4px}
+.category-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.category-tile{border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:#faf7f2;text-align:center}
+.category-tile img{width:100%;aspect-ratio:1;object-fit:cover}
+.category-tile span{display:block;padding:12px 4px;font-size:13px;font-weight:600}
+.category-tile:hover{border-color:var(--oro-osc)}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:900px;margin:auto}
+.featured-grid .ft{aspect-ratio:5/4}
+#coleccion{padding-top:62px}
+#coleccion .sec-head{margin-bottom:22px}
+.filtros{margin-bottom:18px;justify-content:flex-start}
+.catalog-tools{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;padding:18px;background:#f8f4ed;border:1px solid var(--linea);border-radius:12px}
+.catalog-tools label{display:block;font-weight:600;font-size:12px;margin-bottom:6px}
+.catalog-tools input,.catalog-tools select{width:100%;height:44px;border:1px solid #c8b9a4;border-radius:7px;padding:0 10px;font:inherit;font-size:14px;background:white;color:#302921}
+.result-count{font-size:12px;color:var(--gris);margin:16px 0 12px}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{box-shadow:none}
+.card .ft{border-radius:0;display:block;width:100%}
+.card .tx{padding:14px;gap:7px}
+.card .cod{font-size:10px;letter-spacing:.05em}
+.card h3{font-size:16px;letter-spacing:.01em}
+.card .corta{font-size:13px}
+.stock{display:block;font-size:11px;color:#665b4c;font-weight:600}
+.stock-disponible{color:#356747}.stock-sobre_pedido{color:#815e2b}.stock-agotado{color:#a23e35}
+.card .pie{margin-top:2px}
+.precio{font-family:var(--sans);font-size:16px;font-weight:600;color:#493726;font-variant-numeric:tabular-nums}
+.precio.consultar{font-size:13px;font-weight:500;letter-spacing:0}
+.card-action{display:block;width:100%;min-height:42px;border:1px solid #ad8c5f;border-radius:7px;font-size:12px;font-weight:600;color:#674e31;padding:8px;margin-top:3px}
+.card-action:hover{color:white;background:#8d652e}
+#verMas{margin-top:26px;color:#765631}
+[hidden]{display:none!important}
+.empty-results{padding:38px 18px;text-align:center;background:#faf7f2;border-radius:12px}.empty-results p{margin:10px 0}
+.service-section{padding:64px 0;background:#f3e8d9}
+.service-inner{display:grid;grid-template-columns: .85fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}
+.service-image{height:350px;border-radius:12px;overflow:hidden}.service-image img{width:100%;height:100%;object-fit:cover}
+.service-copy h2{font-size:clamp(30px,4vw,44px)}.service-copy p{max-width:530px;margin-bottom:24px;color:#5b4e3e;line-height:1.8}
+.service-copy .btn-oro{background:#8d652e;color:white}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8d652e;outline-offset:3px}
+#enviarPedido[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.hero-editorial .hero-in{padding:34px 20px 40px;gap:28px}.hero-copy-line{margin:10px auto 16px}.hero-visual{height:350px}.hero-editorial h1{font-size:clamp(42px,8vw,60px)}.service-inner{grid-template-columns:1fr 1fr}.service-image{height:300px}.catalog-tools{grid-template-columns:1fr 1fr}.search-wrap{grid-column:1/-1}}
+@media(max-width:600px){body > header .nav{height:64px}body > header .links{top:64px}section[id]{scroll-margin-top:78px}.hero-editorial .hero-in{padding:28px 16px 35px;gap:25px}.hero-editorial h1{font-size:44px}.hero-editorial p{margin-bottom:18px;line-height:1.7}.hero-visual{height:285px}.hero-editorial .hero-datos{gap:8px 12px;margin-top:18px}.hero-editorial .hero-datos span{font-size:10px}.category-section,.featured-section{padding:28px 0}.category-grid{gap:8px}.category-tile span{font-size:11px;padding:9px 4px}.featured-grid,.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.featured-grid .card:last-child{display:none}.card .tx{padding:10px 9px}.card h3{font-size:14px;overflow-wrap:anywhere}.card .corta{display:none}.card .cod{font-size:9px}.card .stock{font-size:10px}.card .precio{font-size:14px}.card-action{font-size:11px;min-height:44px}.catalog-tools{padding:12px;gap:10px}.catalog-tools input,.catalog-tools select{font-size:13px}.filtros{gap:6px}.chip{padding:8px 12px;min-height:40px;letter-spacing:.04em}.section-heading h2{font-size:24px}.text-link{font-size:11px}.service-inner{grid-template-columns:1fr;gap:22px}.service-image{height:240px}.service-section{padding:36px 0}.ws-flot{width:48px;height:48px;right:12px;bottom:12px}.modal .gal-m img.prin{max-height:40vh;object-fit:contain;background:#eee4d6}.modal .info{padding:18px}.modal h3{font-size:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* FASE 1 — Identidad visual Dalian: marfil, café y oro mate.
+   Capa editorial independiente de la lógica del catálogo y carrito. */
+:root{
+ --negro:#28241f; --negro2:#463b2e; --oro:#a47a43; --oro-claro:#dac3a0; --oro-osc:#795b35;
+ --marfil:#faf8f4; --marfil2:#f0ebe2; --texto:#2d2924; --gris:#605b53; --linea:#e4ded3;
+ --radio:8px; --ancho:1240px;
+ --serif:'Cormorant Garamond',Georgia,serif;
+}
+body{background:var(--marfil);font-size:15px}
+h1,h2,h3{font-family:var(--serif);letter-spacing:0;font-weight:500}
+h2{font-size:clamp(34px,4.4vw,54px);line-height:1.05;margin:0 0 12px}
+.lead{font-family:var(--sans);font-size:14px;font-style:normal;line-height:1.75;color:var(--gris)}
+.eyebrow{font-size:10px;letter-spacing:.19em;color:var(--oro-osc)}
+.sec{padding:clamp(54px,7vw,90px) 0}
+.sec-head{margin-bottom:32px}
+.promo{background:#352c22;color:#f7efe4;border:0;padding:9px 12px;letter-spacing:.08em;font-size:11px}
+body>header{background:#fffcf8;color:var(--texto);box-shadow:none;border-bottom:1px solid var(--linea);backdrop-filter:none}
+body>header .nav{height:76px;gap:20px}
+body>header .marca{gap:8px}
+body>header .marca-simbolo{width:45px;height:50px}
+body>header .marca-simbolo img{height:46px}
+body>header .marca-nombre b{font-family:'Cinzel',Georgia,serif;font-size:20px;color:#795b35}
+body>header .marca-nombre small{font-size:8px;color:#67523c}
+body>header .links{gap:clamp(12px,1.8vw,28px);align-items:center;font-size:11px;letter-spacing:.075em}
+body>header .links a{padding:8px 0;position:relative;white-space:nowrap}
+body>header .links a:hover{color:#795b35}
+body>header .links a:hover::after{content:'';position:absolute;bottom:3px;left:0;right:0;height:1px;background:#a47a43}
+body>header .bolsa .n{background:#795b35}
+.btn{border-radius:4px;min-height:46px;letter-spacing:.09em;font-size:11px}
+.btn-oro,.hero .btn-oro,.service-copy .btn-oro{color:#fff;background:#795b35;box-shadow:none}
+.btn-oro:hover,.hero .btn-oro:hover,.service-copy .btn-oro:hover{background:#624724;filter:none;transform:none}
+.btn-linea,.hero .btn-linea{border:1px solid #b2a08a;color:#4b3927;background:transparent}
+.btn-linea:hover,.hero .btn-linea:hover{background:#f0ebe2}
+.btn-ws{background:#226d46;color:white}
+.btn-ws:hover{background:#1a5938}
+.hero-editorial{background:#f5f1e9;border-bottom:1px solid var(--linea)}
+.hero-editorial::before,.hero-visual::before{display:none}
+.hero-editorial .hero-in{max-width:1320px;min-height:0;grid-template-columns:minmax(0,.89fr) minmax(0,1.11fr);padding:48px 32px 52px;gap:clamp(32px,5vw,80px);align-items:center}
+.hero-copy{max-width:520px}
+.hero-pretitle{font-size:10px;text-transform:uppercase;color:#795b35;letter-spacing:.19em;margin:0 0 22px}
+.hero-editorial h1{font-size:clamp(55px,6.3vw,88px);font-weight:500;line-height:.98;letter-spacing:-.035em;color:#2d2924;margin:0 0 26px}
+.hero-editorial h1 em{color:#795b35;font-weight:400;white-space:nowrap}
+.hero-editorial p{font-size:15px;line-height:1.85;margin-bottom:28px;max-width:420px;color:#60574c}
+.hero-editorial .ctas .btn{min-height:48px;letter-spacing:.06em;font-size:11px;padding:13px 19px}
+.hero-editorial .hero-datos{gap:12px 16px;border-top:1px solid #d9d0c1;margin-top:30px;padding-top:15px}
+.hero-editorial .hero-datos span{font-size:11px;white-space:normal;color:#60574c}
+.hero-editorial .hero-datos span+span::before{content:'·';color:#a47a43;margin-right:12px}
+.hero-visual{height:clamp(390px,39vw,535px);width:100%;margin:0}
+.hero-visual-main{width:77%;height:100%;top:0;right:0;border-radius:6px;box-shadow:none;background:#e3d6c3}
+.hero-visual-main img{object-position:center}
+.hero-visual-secondary{width:36%;height:45%;left:0;bottom:11%;border:6px solid #f5f1e9;border-radius:5px;box-shadow:0 6px 28px #29211d18;background:#e3d6c3}
+.hero-visual-label{left:0;right:auto;bottom:0;width:23%;padding:7px 8px 0 0;background:transparent;border:0;box-shadow:none}
+.hero-visual-label span{font-size:10px;letter-spacing:0;color:#60574c;text-transform:none;margin:0;font-weight:600}
+.hero-visual-label strong{display:none}
+.category-section,.featured-section{background:#fff;padding:48px 0}
+.category-section{border-bottom:1px solid #f0eae0}
+.section-heading{margin-bottom:20px;align-items:center}
+.section-heading h2{font-size:clamp(30px,4vw,44px);margin:0}
+.text-link{font-size:12px;letter-spacing:0;color:#795b35;text-underline-offset:4px}
+.category-grid{gap:18px}
+.category-tile{border-radius:0;border:0;background:white;overflow:visible}
+.category-tile img{border-radius:5px;aspect-ratio:1/1.08;transition:filter .2s;object-fit:cover}
+.category-tile span{font-size:14px;font-weight:500;padding:10px 0 2px;color:#302921}
+.category-tile:hover img{filter:brightness(.94)}
+.featured-section{background:#faf8f4;padding-top:45px}
+.featured-grid{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.featured-grid .ft{aspect-ratio:4/3}
+#coleccion{padding-top:70px}
+.card{border:1px solid var(--linea);border-radius:6px;background:#fff;box-shadow:none}
+.card:hover{box-shadow:0 8px 22px #281e1510;transform:translateY(-2px)}
+.card .ft{aspect-ratio:4/5;border-radius:0;background:#f0ebe2}
+.card .ft img{transition:transform .28s}
+.card .tx{padding:15px 16px;gap:8px}
+.card .cod{font-size:10px;color:#6c6358}
+.card h3{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.12;color:#302921}
+.card .corta{color:#605b53}
+.tag{border-radius:3px;letter-spacing:.04em;font-size:10px;padding:6px 8px;background:#352c22;color:white}
+.tag.ag{background:#96372e;color:white}
+.card .precio,.precio{color:#392d22;font-weight:600}
+.card-action{border:1px solid #a98d69;color:#624724;border-radius:4px;min-height:44px}
+.card-action:hover{background:#795b35; color:white}
+.filtros{gap:7px}
+.chip,.pill{border-radius:4px;color:var(--texto)}
+.chip.on,.chip:hover,.pill.on{background:#795b35;border-color:#795b35;color:white}
+.catalog-tools{border-radius:6px;background:#faf8f4}
+.catalog-tools input,.catalog-tools select{border-radius:4px}
+.promo-descuento{border-radius:4px;background:#f5f0e7;color:#624724}
+.service-section{background:#eae1d3;padding:64px 0}
+.service-image{border-radius:6px;height:380px}
+.service-copy h2{font-size:clamp(36px,4.5vw,58px);line-height:1.05}
+.service-copy .eyebrow{display:block;margin-bottom:13px}
+#materiales,#promos{background:#fff}
+.mat,.promo-c,.paso{border:1px solid var(--linea);border-radius:6px;box-shadow:none;background:#fff}
+.mat h3,.promo-c h3,.paso h3{font-size:24px;letter-spacing:0}
+.pers .vista{border-radius:6px;box-shadow:none}
+#personaliza{background:#faf8f4}
+.paso::before{color:#795b35;font-size:24px}
+#comprar{background:#f0ebe2!important}
+.gal img{border-radius:4px}
+footer{background:#352c22;color:#f2e8dc;border:0}
+footer .foot h4{color:#e1c79d}
+footer .foot a:hover{color:#fff}
+footer .foot img{width:150px;background:#f5f1e9;padding:10px;border-radius:4px;margin-bottom:12px}
+footer .copy{border-top-color:#74614c;color:#e4d8c8}
+.modal{border-radius:8px;background:#faf8f4}
+.modal h3{font-family:var(--serif);font-size:34px;line-height:1.1}
+.drawer header{background:#352c22}
+.drawer header h3{font-size:23px}
+.ws-flot{background:#226d46;box-shadow:0 3px 12px #2c2a2528}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #795b35;outline-offset:3px}
+@media(max-width:960px){
+ body>header .links{gap:12px;font-size:10px}
+ .hero-editorial .hero-in{padding:38px 22px;gap:25px}
+ .hero-editorial h1{font-size:clamp(49px,6.9vw,70px)}
+ .hero-visual{height:390px}
+ .category-grid{gap:12px}
+}
+@media(max-width:860px){
+ body>header .links{background:#fffcf8;align-items:stretch}
+ body>header .links a{padding:14px 0}
+ body>header .links a:hover::after{display:none}
+ .hero-editorial .hero-in{grid-template-columns:1fr;padding:36px 24px;gap:26px}
+ .hero-copy{text-align:center;max-width:640px}
+ .hero-editorial h1{font-size:clamp(47px,8.8vw,72px);margin-bottom:16px}
+ .hero-editorial p{margin-left:auto;margin-right:auto}
+ .hero-visual{max-width:580px;height:clamp(320px,65vw,440px);margin:auto}
+ .hero-visual-label{text-align:left}
+ .hero-pretitle{margin-bottom:14px}
+ .hero-visual-secondary{bottom:11%}
+ .hero-editorial .hero-datos{justify-content:center;margin-top:18px}
+ .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .service-image{height:300px}
+}
+@media(max-width:600px){
+ body>header .nav{height:64px}
+ body>header .marca-nombre b{font-size:17px}
+ body>header .marca-simbolo{width:36px;height:43px}
+ body>header .marca-simbolo img{height:41px}
+ .hero-editorial .hero-in{padding:28px 16px 30px;gap:24px}
+ .hero-editorial h1{font-size:clamp(43px,10.9vw,61px);line-height:1.02;letter-spacing:-.027em}
+ .hero-editorial p{font-size:14px;margin-bottom:20px}
+ .hero-editorial .ctas{gap:9px}
+ .hero-editorial .hero-datos{padding-top:13px;margin-top:18px;gap:7px 12px}
+ .hero-editorial .hero-datos span{font-size:10px}
+ .hero-editorial .hero-datos span+span::before{margin-right:7px}
+ .hero-visual{height:clamp(240px,70vw,360px)}
+ .hero-visual-main{width:79%}
+ .hero-visual-secondary{width:37%;border-width:4px}
+ .hero-visual-label{width:21%;font-size:9px;bottom:0}
+ .hero-visual-label span{font-size:9px}
+ .section-heading h2{font-size:30px}
+ .section-heading{gap:10px}
+ .text-link{font-size:10px}
+ .category-section,.featured-section{padding:30px 0}
+ .category-grid{gap:10px}
+ .category-tile span{font-size:12px;padding-top:7px}
+ .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .featured-grid .card:last-child{display:flex}
+ .card .tx{padding:10px}
+ .card h3{font-size:19px}
+ .card .cod{font-size:9px}
+ .card-action{font-size:11px}
+ .service-section{padding:38px 0}
+ .service-image{height:230px}
+ .modal h3{font-size:27px}
+}
+@media(max-width:360px){.hero-editorial h1{font-size:39px}.hero-editorial h1 em{white-space:normal}.section-heading h2{font-size:27px}.hero-visual-label{display:none}}
+
 </style>
 </head>
 <body>
@@ -462,7 +691,7 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     </a>
     <nav class="links" id="links">
       <a href="#coleccion">Colección</a>
-      <a href="#materiales">Materiales</a>
+      <a href="#tejido">Cambio de tejido</a>
       <a href="#personaliza">Personaliza</a>
       <a href="#promos">Promos</a>
       <a href="#comprar">Cómo comprar</a>
@@ -473,7 +702,7 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
         <svg class="i" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 15H5L4 7h3zm2 0h6V6a3 3 0 0 0-6 0v1zm-2.9 2 .8 11h10.2l.8-11H6.1z"/></svg>
         <span class="n" id="nBolsa">0</span>
       </button>
-      <button class="menu-btn" id="menuBtn" aria-label="Menú"><svg class="i" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menú" aria-expanded="false" aria-controls="links"><svg class="i" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
     </div>
   </div>
 </header>
@@ -481,11 +710,9 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 <section class="hero hero-editorial" id="inicio">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <span class="hero-pretitle">EL UNIVERSO DALIAN <span aria-hidden="true">✦</span> JOYERÍA ARTESANAL</span>
-      <img class="hero-logo" src="img/logo-dalian-transparente.png" alt="Dalian Joyería, logotipo dorado con ave" width="240" height="240">
-      <div class="hero-copy-line" aria-hidden="true"></div>
+      <span class="hero-pretitle">Joyería en oro laminado · Cúcuta</span>
       <h1>El lujo está en<br><em>cada detalle.</em></h1>
-      <p>Descubre joyas en oro laminado que combinan brillo, estilo y dedicación. Piezas especiales para acompañarte y regalar momentos inolvidables.</p>
+      <p>Joyas en oro laminado y manillas tejidas a mano. Encuentra un detalle especial, personaliza tu diseño o regala un momento inolvidable.</p>
       <div class="ctas">
         <a href="#coleccion" class="btn btn-oro">Explorar colección</a>
         <a href="#" class="btn btn-linea ws-link" data-msg="¡Hola, DALIAN! 💎 Quiero comprar una joya. ¿Me ayudan a elegir y hacer mi pedido?">
@@ -494,9 +721,9 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
         </a>
       </div>
       <div class="hero-datos">
-        <span><i aria-hidden="true">✧</i> Hecho con dedicación</span>
-        <span><i aria-hidden="true">✧</i> Atención personalizada</span>
-        <span><i aria-hidden="true">✧</i> Envíos a Colombia</span>
+        <span>Domicilios en Cúcuta</span>
+        <span>Atención personalizada</span>
+        <span>Envíos a Colombia</span>
       </div>
     </div>
     <div class="hero-visual" aria-label="Piezas destacadas de Dalian">
@@ -506,36 +733,59 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
       <div class="hero-visual-secondary">
         <img src="img/p21.jpg" alt="Set Titán, manilla y anillo a juego" loading="lazy" width="360" height="420">
       </div>
-      <div class="hero-visual-label"><span>DALIAN · JOYERÍA</span><strong>Piezas con personalidad</strong></div>
-      <span class="hero-visual-star" aria-hidden="true">✦</span>
+      <div class="hero-visual-label"><span>Set Titán</span></div>
     </div>
   </div>
 </section>
 
+<section class="category-section" aria-labelledby="categoryTitle">
+  <div class="wrap">
+    <div class="section-heading"><h2 id="categoryTitle">Explora por categoría</h2><a href="#coleccion" class="text-link" data-category="todos">Ver colección completa <span aria-hidden="true">→</span></a></div>
+    <div class="category-grid" id="categoryGrid"></div>
+  </div>
+</section>
+<section class="featured-section" aria-labelledby="featuredTitle">
+  <div class="wrap">
+    <div class="section-heading"><h2 id="featuredTitle">Selección Dalian</h2><a href="#coleccion" class="text-link" data-category="todos">Ver todas <span aria-hidden="true">→</span></a></div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </div>
+</section>
 <section class="sec" id="coleccion">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">La colección</span>
-      <h2>Piezas que cuentan tu historia</h2>
+      <h2>La colección</h2>
       <p class="lead">Escoge tu favorita y agrégala a tu pedido. Lo confirmamos contigo por WhatsApp.</p>
-      <p class="promo-descuento">✦ 5% en primera compra o 10% desde 3 topitos participantes · Descuentos no acumulables · ¡Domicilio gratis en Cúcuta desde 3! ✦</p>
+      <p class="promo-descuento">Topos participantes: 5% en primera compra o 10% y domicilio gratis en Cúcuta desde 3 unidades. No acumulables.</p>
     </div>
-    <div class="filtros" id="filtros"></div>
+    <div class="filtros" id="filtros" aria-label="Categorías"></div>
+    <div class="catalog-tools">
+      <div class="search-wrap"><label for="buscarJoyas">Buscar en el catálogo</label><input id="buscarJoyas" type="search" placeholder="Ej. Guadalupe, anillo, DM-01"></div>
+      <div><label for="rangoPrecio">Precio</label><select id="rangoPrecio"><option value="todos">Todos los precios</option><option value="publicado">Con precio publicado</option><option value="menos100">Hasta $100.000</option><option value="mas100">Más de $100.000</option><option value="cotizar">Por cotizar</option></select></div>
+      <div><label for="ordenCatalogo">Ordenar</label><select id="ordenCatalogo"><option value="destacados">Destacados</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option><option value="nombre">Nombre A–Z</option></select></div>
+    </div>
+    <p id="contadorProductos" class="result-count" aria-live="polite"></p>
     <div class="grid" id="grid"></div>
+    <div id="sinResultados" class="empty-results" hidden><h3>No encontramos esa joya</h3><p>Prueba otro nombre o limpia los filtros.</p><button class="btn btn-linea" id="limpiarFiltros">Limpiar filtros</button></div>
+    <div class="center"><button class="btn btn-linea" id="verMas">Ver más joyas</button></div>
   </div>
 </section>
 
+<section class="service-section" id="tejido">
+  <div class="wrap service-inner">
+    <div class="service-image"><img src="img/p20.jpg" loading="lazy" alt="Manilla artesanal Dalian con balines y tejido negro"></div>
+    <div class="service-copy"><span class="eyebrow">Servicio a domicilio · Cúcuta</span><h2>Dale una nueva vida a tu manilla</h2><p>Renueva el tejido de tu joya conservando las piezas que tanto significan para ti. Escríbenos con una foto de tu manilla y te confirmamos el servicio, el precio y la disponibilidad.</p><a href="#" class="btn btn-oro ws-link" data-msg="¡Hola, DALIAN! Quiero cotizar un cambio de tejido a domicilio en Cúcuta. ¿Me pueden ayudar?">Cotizar cambio de tejido</a></div>
+  </div>
+</section>
 <section class="sec oscuro" id="materiales">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Materiales</span>
-      <h2>Lo que hace especial a una DALIAN</h2>
+      <h2>Lo que hace especial a Dalian</h2>
       <p class="lead">Tres elementos, una misma promesa: brillo que dura y comodidad para todos los días.</p>
     </div>
     <div class="mats">
-      <div class="mat"><img src="img/sq22.jpg" alt=""><div><h3>Balines diamantados</h3><p>Esferas en oro laminado con corte diamantado que reflejan la luz desde todos los ángulos.</p></div></div>
-      <div class="mat"><img src="img/sq10.jpg" alt=""><div><h3>Neopreno</h3><p>Perlas de acabado mate, livianas y resistentes, en negro, rojo y gris. El contraste perfecto para el dorado.</p></div></div>
-      <div class="mat"><img src="img/sq24.jpg" alt=""><div><h3>Tejido artesanal</h3><p>Cada manilla se teje a mano, nudo por nudo, con cierre corredizo que se ajusta a tu muñeca.</p></div></div>
+      <div class="mat"><img loading="lazy" src="img/sq22.jpg" alt=""><div><h3>Balines diamantados</h3><p>Esferas en oro laminado con corte diamantado que reflejan la luz desde todos los ángulos.</p></div></div>
+      <div class="mat"><img loading="lazy" src="img/sq10.jpg" alt=""><div><h3>Neopreno</h3><p>Perlas de acabado mate, livianas y resistentes, en negro, rojo y gris. El contraste perfecto para el dorado.</p></div></div>
+      <div class="mat"><img loading="lazy" src="img/sq24.jpg" alt=""><div><h3>Tejido artesanal</h3><p>Cada manilla se teje a mano, nudo por nudo, con cierre corredizo que se ajusta a tu muñeca.</p></div></div>
     </div>
   </div>
 </section>
@@ -562,9 +812,8 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 <section class="sec oscuro" id="promos">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Promos de siempre</span>
-      <h2>Más brillo, mejor precio</h2>
-      <p class="lead">Promociones vigentes todo el año. Escríbenos y te ayudamos a armar la tuya.</p>
+      <h2>Promociones</h2>
+      <p class="lead">Consulta las condiciones y disponibilidad de cada oferta antes de hacer tu pedido.</p>
     </div>
     <div class="promos" id="listaPromos"></div>
   </div>
@@ -619,7 +868,7 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
       <p class="lead" id="ttHandle"></p>
     </div>
     <div class="gal">
-      <img src="img/sq13.jpg" alt=""><img src="img/sq19.jpg" alt=""><img src="img/sq01.jpg" alt=""><img src="img/sq14.jpg" alt=""><img src="img/sq18.jpg" alt=""><img src="img/sq11.jpg" alt="">
+      <img loading="lazy" src="img/sq13.jpg" alt=""><img loading="lazy" src="img/sq19.jpg" alt=""><img loading="lazy" src="img/sq01.jpg" alt=""><img loading="lazy" src="img/sq14.jpg" alt=""><img loading="lazy" src="img/sq18.jpg" alt=""><img loading="lazy" src="img/sq11.jpg" alt="">
     </div>
   </div>
 </section>
@@ -657,10 +906,10 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
 </a>
 
-<div class="capa" id="capa"><div class="modal" id="modal"></div></div>
+<div class="capa" id="capa"><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="tituloModal"></div></div>
 
 <div class="fondo-carrito" id="fondoCarrito" aria-hidden="true"></div>
-<aside class="drawer" id="drawer" aria-label="Mi pedido" role="dialog" aria-modal="true">
+<aside class="drawer" id="drawer" aria-label="Mi pedido" role="dialog" aria-modal="true" inert aria-hidden="true">
   <header><h3>MI PEDIDO</h3><button id="cerrarBolsa" style="color:#fff;font-size:24px" aria-label="Cerrar">×</button></header>
   <div class="items" id="items"></div>
   <div class="fin">
@@ -697,7 +946,7 @@ body.carrito-bloqueado{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     </section>
   </div>
 </aside>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="productos.js"></script>
 <script>
@@ -720,73 +969,104 @@ $('#fWs').textContent = 'WhatsApp ' + C.whatsappVisible;
 if (C.whatsapp2) { $('#fWs2').href = 'https://wa.me/' + C.whatsapp2 + '?text=' + encodeURIComponent('¡Hola DALIAN! ✨'); $('#fWs2').target = '_blank'; $('#fWs2').rel = 'noopener'; $('#fWs2').textContent = 'WhatsApp ' + C.whatsapp2Visible; } else $('#fWs2').remove();
 if (C.tiktok) { $('#fTt').href = 'https://www.tiktok.com/' + C.tiktok; $('#fTt').target = '_blank'; $('#fTt').rel = 'noopener'; $('#fTt').textContent = 'TikTok ' + C.tiktok; $('#ttHandle').textContent = 'y en TikTok ' + C.tiktok; } else { $('#fTt').remove(); $('#ttHandle').remove(); }
 $('#fCiudad').textContent = C.ciudad + ' · Envíos a toda Colombia';
-$('#fCiudad').textContent = C.ciudad;
 $('#anio').textContent = new Date().getFullYear();
-$('#menuBtn').onclick = () => $('#links').classList.toggle('abierto');
-document.querySelectorAll('#links a').forEach(a => a.onclick = () => $('#links').classList.remove('abierto'));
+function cerrarMenu(){ $('#links').classList.remove('abierto'); $('#menuBtn').setAttribute('aria-expanded','false'); }
+$('#menuBtn').onclick = () => $('#menuBtn').setAttribute('aria-expanded',String($('#links').classList.toggle('abierto')));
+document.querySelectorAll('#links a').forEach(a => a.onclick = cerrarMenu);
 
-// filtros + grid
-let cat = 'todos';
+// Catálogo, búsqueda, categorías y selección destacada.
+let cat='todos', limite=12;
+const destacados=['DT-01','DM-11','DT-04'];
+const normalizarTexto=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const estados={disponible:'Disponible',sobre_pedido:'Sobre pedido',consultar:'Consultar disponibilidad',agotado:'Agotado'};
+function estado(p){return p.agotado ? 'agotado' : (Object.hasOwn(estados,p.estado) ? p.estado : 'consultar');}
+function precioHTML(p){return p.precio ? `<span class="precio">${fmt(p.precio)}</span>` : '<span class="precio consultar">Consultar precio</span>';}
 function filtros(){
-  const cats = [['todos','Todo']].concat(Object.entries(CATS).filter(([k]) => P.some(p => p.categoria === k)));
-  $('#filtros').innerHTML = cats.map(([k,v]) => `<button class="chip ${k===cat?'on':''}" data-c="${k}">${v}</button>`).join('');
-  document.querySelectorAll('.chip').forEach(b => b.onclick = () => { cat = b.dataset.c; filtros(); grid(); });
+  const cats=[['todos','Todo']].concat(Object.entries(CATS).filter(([k])=>P.some(p=>p.categoria===k)));
+  $('#filtros').innerHTML=cats.map(([k,v])=>`<button class="chip ${k===cat?'on':''}" aria-pressed="${k===cat}" data-c="${k}">${v}</button>`).join('');
+  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>seleccionarCategoria(b.dataset.c,false,true));
 }
-function precioHTML(p){ return p.precio ? `<span class="precio">${fmt(p.precio)}</span>` : `<span class="precio consultar">Consultar precio</span>`; }
+function seleccionarCategoria(k,ir=false,enfocar=false){
+  cat=k;limite=12;filtros();grid();
+  if(enfocar) document.querySelector('[data-c="'+k+'"]')?.focus({preventScroll:true});
+  if(ir) $('#coleccion').scrollIntoView({behavior:'smooth'});
+}
+function tarjeta(p,featured=false){
+  const st=estado(p);
+  const label=featured&&p.codigo==='DT-01'?'Favorito de Dalian':st==='agotado'?'Agotado':'';
+  return `<article class="card">
+    <button class="ft" data-ver="${p.codigo}" aria-label="Ver ${p.nombre}"><img src="${p.fotos[0]}" alt="${p.nombre}" loading="lazy">${label?`<span class="tag ${st==='agotado'?'ag':''}">${label}</span>`:''}</button>
+    <div class="tx"><span class="cod">${CATS[p.categoria]||''} · ${p.codigo}</span><h3>${p.nombre}</h3><p class="corta">${p.corta}</p>
+    <span class="stock stock-${st}">${estados[st]}</span>
+    <div class="pie">${precioHTML(p)}</div>
+    <button class="card-action" ${st==='agotado'||!p.precio?'data-ver':'data-add'}="${p.codigo}" aria-label="${st==='agotado'?'Ver':p.precio?'Agregar':'Cotizar'} ${p.nombre}">${st==='agotado'?'Ver detalles':p.precio?'Agregar al pedido':'Cotizar'}</button></div></article>`;
+}
+function vincularTarjetas(contenedor){
+  contenedor.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>abrir(b.dataset.ver));
+  contenedor.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>agregar(b.dataset.add));
+}
 function grid(){
-  const lista = P.filter(p => cat === 'todos' || p.categoria === cat);
-  $('#grid').innerHTML = lista.map(p => `
-    <article class="card">
-      <button class="ft" data-ver="${p.codigo}" aria-label="Ver ${p.nombre}">
-        <img src="${p.fotos[0]}" alt="${p.nombre}" loading="lazy">
-        ${p.agotado ? '<span class="tag ag">AGOTADO</span>' : p.nuevo ? '<span class="tag">NUEVO</span>' : ''}
-      </button>
-      <div class="tx">
-        <span class="cod">${p.codigo} · ${CATS[p.categoria]||''}</span>
-        <h3>${p.nombre}</h3>
-        <p class="corta">${p.corta}</p>
-        <div class="pie">${precioHTML(p)}<button class="mas" data-add="${p.codigo}" aria-label="Agregar ${p.nombre} al pedido" ${p.agotado?'disabled':''}>+</button></div>
-      </div>
-    </article>`).join('');
-  document.querySelectorAll('[data-ver]').forEach(b => b.onclick = () => abrir(b.dataset.ver));
-  document.querySelectorAll('[data-add]').forEach(b => b.onclick = () => agregar(b.dataset.add));
+  let lista=P.filter(p=>cat==='todos'||p.categoria===cat);
+  const q=normalizarTexto($('#buscarJoyas').value), rango=$('#rangoPrecio').value, orden=$('#ordenCatalogo').value;
+  if(q) lista=lista.filter(p=>normalizarTexto([p.nombre,p.codigo,p.corta,CATS[p.categoria]].join(' ')).includes(q));
+  if(rango==='publicado') lista=lista.filter(p=>p.precio);
+  if(rango==='menos100') lista=lista.filter(p=>p.precio&&Number(p.precio)<=100000);
+  if(rango==='mas100') lista=lista.filter(p=>p.precio&&Number(p.precio)>100000);
+  if(rango==='cotizar') lista=lista.filter(p=>!p.precio);
+  if(orden==='menor'||orden==='mayor') lista.sort((a,b)=>!a.precio?(!b.precio?0:1):!b.precio?-1:(Number(a.precio)-Number(b.precio))*(orden==='menor'?1:-1));
+  else if(orden==='nombre') lista.sort((a,b)=>a.nombre.localeCompare(b.nombre,'es'));
+  else lista.sort((a,b)=>(destacados.includes(a.codigo)?destacados.indexOf(a.codigo):99)-(destacados.includes(b.codigo)?destacados.indexOf(b.codigo):99));
+  $('#grid').innerHTML=lista.slice(0,limite).map(p=>tarjeta(p)).join('');
+  vincularTarjetas($('#grid'));
+  $('#contadorProductos').textContent=lista.length? 'Viendo '+Math.min(limite,lista.length)+' de '+lista.length+' joyas':'0 joyas encontradas';
+  $('#verMas').hidden=lista.length<=limite;$('#sinResultados').hidden=lista.length!==0;
 }
-document.querySelectorAll('.f-cat').forEach(a => a.onclick = () => { cat = a.dataset.cat; filtros(); grid(); });
+const categoriasFoto={manillas:'DM-11',topos:'DT-01',anillos:'DA-01',aretes:'DC-01',pulseras:'DP-01',sets:'DS-02'};
+$('#categoryGrid').innerHTML=Object.entries(categoriasFoto).map(([k,cod])=>{const p=P.find(x=>x.codigo===cod);return p?`<a class="category-tile" href="#coleccion" data-category="${k}"><img src="${p.fotos[0]}" loading="lazy" alt=""><span>${CATS[k]}</span></a>`:'';}).join('');
+$('#featuredGrid').innerHTML=destacados.map(cod=>P.find(p=>p.codigo===cod)).filter(Boolean).map(p=>tarjeta(p,true)).join('');
+vincularTarjetas($('#featuredGrid'));
+document.querySelectorAll('[data-category],.f-cat').forEach(a=>a.onclick=e=>{e.preventDefault();$('#buscarJoyas').value='';$('#rangoPrecio').value='todos';seleccionarCategoria(a.dataset.category||a.dataset.cat,true);});
+$('#buscarJoyas').addEventListener('input',()=>{limite=12;grid();});
+['#rangoPrecio','#ordenCatalogo'].forEach(s=>$(s).addEventListener('change',()=>{limite=12;grid();}));
+$('#limpiarFiltros').onclick=()=>{$('#buscarJoyas').value='';$('#rangoPrecio').value='todos';$('#ordenCatalogo').value='destacados';seleccionarCategoria('todos');$('#buscarJoyas').focus();};
+$('#verMas').onclick=()=>{const old=limite;limite+=12;grid();$('#grid').children[old]?.querySelector('button')?.focus({preventScroll:true});};
 
 // modal
+let focoAnteriorModal=null;
 function abrir(cod){
-  const p = P.find(x => x.codigo === cod);
+  const p = P.find(x => x.codigo === cod); if(!p)return; focoAnteriorModal=document.activeElement;
   $('#modal').innerHTML = `
     <button class="cerrar" id="cerrarM" aria-label="Cerrar">×</button>
     <div class="gal-m"><img class="prin" id="prin" src="${p.fotos[0]}" alt="${p.nombre}">
       ${p.fotos.length > 1 ? `<div class="miniat">${p.fotos.map((f,i)=>`<img src="${f}" class="${i?'':'on'}" alt="">`).join('')}</div>` : ''}</div>
     <div class="info">
       <span class="eyebrow">${p.codigo} · ${CATS[p.categoria]||''}</span>
-      <h3>${p.nombre}</h3>
+      <h3 id="tituloModal">${p.nombre}</h3>
       ${precioHTML(p)}
+      <p class="stock stock-${estado(p)}">${estados[estado(p)]}</p>
       <p style="margin-top:14px;font-size:14.5px">${p.descripcion}</p>
       <ul>${p.detalles.map(d=>`<li>${d}</li>`).join('')}</ul>
       <div class="acc">
-        <button class="btn btn-oro" id="addM" ${p.agotado?'disabled':''}>${p.agotado?'Agotado':'Agregar al pedido'}</button>
+        <button class="btn btn-oro" id="addM" ${estado(p)==='agotado'?'disabled':''}>${estado(p)==='agotado'?'Agotado':p.precio?'Agregar al pedido':'Agregar para cotizar'}</button>
         <a class="btn btn-ws" target="_blank" rel="noopener" href="${ws('¡Hola DALIAN! Me interesa: ' + p.nombre + ' (' + p.codigo + '). ¿Me das más información?')}">Preguntar por WhatsApp</a>
       </div>
     </div>`;
-  $('#capa').classList.add('on');
+  $('#capa').classList.add('on'); $('#cerrarM').focus({preventScroll:true});
   $('#cerrarM').onclick = cerrar;
   $('#addM').onclick = () => { agregar(cod); cerrar(); };
   document.querySelectorAll('.miniat img').forEach(m => m.onclick = () => {
     $('#prin').src = m.src; document.querySelectorAll('.miniat img').forEach(x=>x.classList.remove('on')); m.classList.add('on'); });
 }
-function cerrar(){ $('#capa').classList.remove('on'); }
+function cerrar(){ if(!$('#capa').classList.contains('on'))return; $('#capa').classList.remove('on'); focoAnteriorModal?.focus({preventScroll:true}); }
 $('#capa').onclick = e => { if (e.target.id === 'capa') cerrar(); };
-document.addEventListener('keydown', e => { if (e.key === 'Escape'){ cerrar(); cerrarCarrito(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape'){ cerrar(); cerrarCarrito(); cerrarMenu(); } });
 
 // bolsa (pedido)
 let bolsa = {};
 try { bolsa = JSON.parse(localStorage.getItem('dalian_bolsa') || '{}'); } catch(e){}
 function guardar(){ try { localStorage.setItem('dalian_bolsa', JSON.stringify(bolsa)); } catch(e){} }
 function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(()=>el.classList.remove('on'), 1800); }
-function agregar(cod){ bolsa[cod] = (bolsa[cod]||0) + 1; guardar(); pintarBolsa(); toast('Agregado a tu pedido ✦'); }
+function agregar(cod){ const prod=P.find(p=>p.codigo===cod); if(!prod||estado(prod)==='agotado')return; bolsa[cod] = (bolsa[cod]||0) + 1; guardar(); pintarBolsa(); toast('Agregado a tu pedido ✦'); }
 function pintarBolsa(){
   const cods = Object.keys(bolsa).filter(c => P.find(p=>p.codigo===c));
   $('#nBolsa').textContent = cods.reduce((s,c)=>s+bolsa[c],0);
@@ -886,7 +1166,7 @@ function pintarBolsa(){
     detalleProductos + validacion + detalleEntrega + resultado +
     (haySinPrecio ? '\nTambién hay piezas pendientes de cotización.' : '');
   $('#enviarPedido').href = cods.length ? ws(msg) : '#';
-  $('#enviarPedido').target = '_blank';
+  $('#enviarPedido').target = '_blank'; $('#enviarPedido').rel='noopener noreferrer'; $('#enviarPedido').setAttribute('aria-disabled',String(!cods.length));
   // El enlace de pago nunca equivale a cobro automático: primer paso, validar pedido por WhatsApp.
   // Requerimos precios completos, domicilio definido y dirección antes de permitir abrirlo.
   const firmaActualPago = JSON.stringify({
@@ -928,19 +1208,19 @@ function abrirCarrito(){
   document.body.style.top = '-' + scrollPrevioCarrito + 'px';
   document.body.classList.add('carrito-bloqueado');
   $('#fondoCarrito').classList.add('on');
-  $('#drawer').classList.add('on');
+  $('#drawer').inert=false; $('#drawer').setAttribute('aria-hidden','false'); $('#drawer').classList.add('on'); $('#cerrarBolsa').focus({preventScroll:true});
   $('#drawer').scrollTop = 0;
 }
 function cerrarCarrito(){
   if (!$('#drawer').classList.contains('on')) return;
-  $('#drawer').classList.remove('on');
+  $('#drawer').classList.remove('on'); $('#drawer').inert=true; $('#drawer').setAttribute('aria-hidden','true');
   $('#fondoCarrito').classList.remove('on');
   document.body.classList.remove('carrito-bloqueado');
   document.body.style.top = '';
   const scrollAnterior = document.documentElement.style.scrollBehavior;
   document.documentElement.style.scrollBehavior = 'auto';
   window.scrollTo(0, scrollPrevioCarrito);
-  document.documentElement.style.scrollBehavior = scrollAnterior;
+  document.documentElement.style.scrollBehavior = scrollAnterior; $('#abrirBolsa').focus({preventScroll:true});
 }
 $('#abrirBolsa').onclick = abrirCarrito;
 $('#cerrarBolsa').onclick = cerrarCarrito;
@@ -954,6 +1234,7 @@ const comunasDisponibles = Object.keys(window.DALIAN_TARIFAS_POR_COMUNA || {}).m
 $('#comunaEntrega').innerHTML += comunasDisponibles.map(c => '<option value="' + c + '">Comuna ' + c + '</option>').join('');
 $('#primeraCompra').addEventListener('change', pintarBolsa);
 $('#nequiConfirmado').addEventListener('change', pintarBolsa);
+$('#enviarPedido').addEventListener('click', e=>{if($('#enviarPedido').getAttribute('aria-disabled')==='true')e.preventDefault();});
 $('#abrirNequi').addEventListener('click', e => {
   if ($('#abrirNequi').getAttribute('aria-disabled') === 'true') { e.preventDefault(); return; }
   // No confiar en valores calculados en el navegador: Nequi debe mostrar el monto confirmado con el comercio.
