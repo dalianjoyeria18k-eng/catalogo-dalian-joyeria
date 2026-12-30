@@ -735,6 +735,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .noscript-note{padding:12px;text-align:center;background:var(--marfil2);color:var(--texto)}
 .noscript-note a{text-decoration:underline}
 @media(max-width:600px){.social-actions{flex-direction:column;max-width:360px;margin:20px auto}}
+/* Catálogo: conservar las piezas completas y alinear las acciones. */
+.card[data-categoria="dijes"] .ft img,
+.card[data-categoria="herrajes"] .ft img,
+.card[data-categoria="topos"] .ft img,
+.card[data-categoria="aretes"] .ft img{object-fit:contain;background:#faf8f4}
+.card[data-categoria="dijes"] .ft,.card[data-categoria="herrajes"] .ft,
+.card[data-categoria="topos"] .ft,.card[data-categoria="aretes"] .ft{background:#faf8f4}
+.card .pie{margin-top:auto;padding-top:8px}
+.card .ft .foto-count{position:absolute;bottom:8px;right:8px;background:#fffef8ed;color:#4f473e;padding:4px 7px;font-size:10px;border-radius:4px;line-height:1.2}
+.modal .gal-m img.prin{object-fit:contain;background:#faf8f4}
+.miniat .miniatura img{object-fit:contain;background:#faf8f4}
+@media(max-width:600px){.card .ft .foto-count{bottom:5px;right:5px;font-size:9px}}
 </style>
 </head>
 <body>
@@ -819,7 +831,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
     </div>
     <div class="filtros" id="filtros" aria-label="Categorías"></div>
     <div class="catalog-tools">
-      <div class="search-wrap"><label for="buscarJoyas">Buscar en el catálogo</label><input id="buscarJoyas" type="search" placeholder="Ej. Guadalupe, anillo, DM-01"></div>
+      <div class="search-wrap"><label for="buscarJoyas">Buscar en el catálogo</label><input id="buscarJoyas" type="search" placeholder="Ej. Guadalupe, tejido negro, DX-01"></div>
       <div><label for="rangoPrecio">Precio</label><select id="rangoPrecio"><option value="todos">Todos los precios</option><option value="publicado">Con precio publicado</option><option value="menos100">Hasta $100.000</option><option value="mas100">Más de $100.000</option><option value="cotizar">Por cotizar</option></select></div>
       <div><label for="ordenCatalogo">Ordenar</label><select id="ordenCatalogo"><option value="destacados">Destacados</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option><option value="nombre">Nombre A–Z</option></select></div>
     </div>
@@ -1017,7 +1029,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </aside>
 <div class="toast" id="toast"><span id="toastTexto" role="status" aria-live="polite"></span><button id="toastPedido" hidden>Ver pedido</button></div>
 
-<script src="productos.js"></script>
+<script src="productos.js?v=20261230-catalogo"></script>
 <script>
 (function(){
 const C = window.DALIAN_CONFIG, CATS = window.DALIAN_CATEGORIAS, P = window.DALIAN_PRODUCTOS;
@@ -1076,8 +1088,8 @@ function seleccionarCategoria(k,ir=false,enfocar=false){
 function tarjeta(p,featured=false){
   const st=estado(p);
   const label=featured&&p.codigo==='DT-01'?'Favorito de Dalian':st==='agotado'?'Agotado':'';
-  return `<article class="card">
-    <button class="ft" data-ver="${p.codigo}" aria-label="Ver ${p.nombre}"><img src="${p.fotos[0]}" alt="${p.nombre}" loading="lazy">${label?`<span class="tag ${st==='agotado'?'ag':''}">${label}</span>`:''}</button>
+  return `<article class="card" data-categoria="${p.categoria}">
+    <button class="ft" data-ver="${p.codigo}" aria-label="Ver ${p.nombre}"><img src="${p.fotos[0]}" alt="${p.nombre}" loading="lazy">${p.fotos.length>1?`<span class="foto-count">${p.fotos.length} fotos</span>`:''}${label?`<span class="tag ${st==='agotado'?'ag':''}">${label}</span>`:''}</button>
     <div class="tx"><span class="cod">${CATS[p.categoria]||''} · ${p.codigo}</span><h3>${p.nombre}</h3><p class="corta">${p.corta}</p>
     <span class="stock stock-${st}">${estados[st]}</span>
     <div class="pie">${precioHTML(p)}</div>
@@ -1091,7 +1103,11 @@ function grid(){
   let lista=P.filter(p=>cat==='todos'||p.categoria===cat);
   if($('#ocultarAgotados').checked)lista=lista.filter(p=>estado(p)!=='agotado');
   const q=normalizarTexto($('#buscarJoyas').value), rango=$('#rangoPrecio').value, orden=$('#ordenCatalogo').value;
-  if(q) lista=lista.filter(p=>normalizarTexto([p.nombre,p.codigo,p.corta,CATS[p.categoria]].join(' ')).includes(q));
+  const aliasCategoria={manillas:'manilla brazalete tejido',anillos:'anillo sortija',topos:'topo arete pendiente',pulseras:'pulsera brazalete',aretes:'candonga argolla arete',sets:'set combo conjunto',dijes:'dije colgante',herrajes:'herraje conector'};
+  if(q){const palabras=q.split(/\s+/).filter(Boolean);lista=lista.filter(p=>{
+    const texto=normalizarTexto([p.nombre,p.codigo,p.corta,p.descripcion,CATS[p.categoria],aliasCategoria[p.categoria],...p.detalles.filter(d=>!d.includes('no incluida'))].join(' '));
+    return palabras.every(palabra=>texto.includes(palabra));
+  });}
   if(rango==='publicado') lista=lista.filter(p=>p.precio);
   if(rango==='menos100') lista=lista.filter(p=>p.precio&&Number(p.precio)<=100000);
   if(rango==='mas100') lista=lista.filter(p=>p.precio&&Number(p.precio)>100000);
@@ -1122,7 +1138,7 @@ function abrir(cod){
   const p = P.find(x => x.codigo === cod); if(!p)return; focoAnteriorModal=document.activeElement;
   $('#modal').innerHTML = `
     <button class="cerrar" id="cerrarM" aria-label="Cerrar">×</button>
-    <div class="gal-m"><img class="prin" id="prin" src="${p.fotos[0]}" alt="${p.nombre}">
+    <div class="gal-m"><img class="prin" id="prin" src="${p.fotos[0]}" alt="${p.nombre} — foto 1">
       ${p.fotos.length > 1 ? `<div class="miniat">${p.fotos.map((f,i)=>`<button type="button" class="miniatura ${i?'':'on'}" aria-label="Ver fotografía ${i+1}" aria-pressed="${i===0}" data-foto="${i}"><img src="${f}" alt=""></button>`).join('')}</div>` : ''}</div>
     <div class="info">
       <span class="eyebrow">${p.codigo} · ${CATS[p.categoria]||''}</span>
@@ -1140,7 +1156,7 @@ function abrir(cod){
   $('#capa').classList.add('on'); document.body.classList.add('modal-abierto'); $('#cerrarM').focus({preventScroll:true});
   $('#cerrarM').onclick = cerrar;
   $('#addM').onclick = () => { agregar(cod); cerrar(); };
-  document.querySelectorAll('.miniat .miniatura').forEach(m=>m.onclick=()=>{ $('#prin').src=p.fotos[Number(m.dataset.foto)]; document.querySelectorAll('.miniat .miniatura').forEach(x=>{x.classList.toggle('on',x===m);x.setAttribute('aria-pressed',String(x===m));}); });
+  document.querySelectorAll('.miniat .miniatura').forEach(m=>m.onclick=()=>{ $('#prin').src=p.fotos[Number(m.dataset.foto)]; $('#prin').alt=p.nombre+' — foto '+(Number(m.dataset.foto)+1); document.querySelectorAll('.miniat .miniatura').forEach(x=>{x.classList.toggle('on',x===m);x.setAttribute('aria-pressed',String(x===m));}); });
   $('#compartirProducto').onclick=async()=>{const enlace=urlProducto(cod);try{await navigator.clipboard.writeText(enlace);toast('Enlace copiado');}catch(e){window.prompt('Copia el enlace de esta joya:',enlace);}};
 }
 function cerrar(){ if(!$('#capa').classList.contains('on'))return; $('#capa').classList.remove('on'); document.body.classList.remove('modal-abierto'); focoAnteriorModal?.focus({preventScroll:true}); }
