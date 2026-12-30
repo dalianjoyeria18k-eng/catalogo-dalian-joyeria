@@ -1022,6 +1022,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 (function(){
 const C = window.DALIAN_CONFIG, CATS = window.DALIAN_CATEGORIAS, P = window.DALIAN_PRODUCTOS;
 const $ = s => document.querySelector(s);
+const hayPreciosCatalogo = P.some(p=>Number(p.precio)>0);
+const codigosPromocion = new Set(window.DALIAN_PRODUCTOS_PROMO || []);
+const hayPromoCotizable = P.some(p=>codigosPromocion.has(p.codigo)&&Number(p.precio)>0);
+if (!hayPreciosCatalogo) {
+  $('#rangoPrecio').parentElement.style.display='none';
+  $('#ordenCatalogo').querySelectorAll('option[value="menor"],option[value="mayor"]').forEach(o=>o.hidden=true);
+  $('.catalog-tools').style.gridTemplateColumns='repeat(auto-fit,minmax(min(100%,220px),1fr))';
+}
+if (!hayPromoCotizable) {
+  $('.promo-descuento').style.display='none';
+  $('.promo-primera').style.display='none';
+}
+
 const fmt = v => v ? '$' + Number(v).toLocaleString('es-CO') : '';
 const ws = msg => 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(msg);
 const LINK_NEQUI_NEGOCIOS = 'https://checkout.nequi.wompi.co/l/IjsdKU'; // Enlace facilitado por el comercio; verificar vigencia y modalidad de monto en Nequi Negocios.
@@ -1220,7 +1233,7 @@ function pintarBolsa(){
   }
   if (faltantes && unidadesPromo && cods.length) resumen.push(`<p class="tip">Agrega ${faltantes} ${faltantes===1?'topito participante más':'topitos participantes más'} para recibir 10% en esos modelos.</p>`);
   if (haySinPrecio) resumen.push('<p class="nota">Los artículos sin precio publicado se cotizan por WhatsApp y no cuentan para el descuento.</p>');
-  if (!cods.length) resumen.push('<p class="tip">5% en la primera compra o 10% y domicilio gratis en Cúcuta desde 3 topitos participantes.</p>');
+  if (!cods.length && hayPromoCotizable) resumen.push('<p class="tip">5% en la primera compra o 10% y domicilio gratis en Cúcuta desde 3 topitos participantes.</p>');
   if (envioGratis && domicilio === null) resumen.push('<p class="tip">¡Tu compra cumple para domicilio gratis en Cúcuta! Ingresa tu barrio y confirma la comuna para activarlo.</p>');
   if (cods.length) {
     resumen.push(`<div class="fila ${domicilioCobrado === null ? 'domicilio-pendiente' : (envioGratis ? 'envio-gratis' : '')}"><span>Domicilio</span><strong>${domicilioCobrado === null ? 'Por confirmar según zona' : (envioGratis ? 'GRATIS' : (domicilio === 0 ? 'Sin costo' : fmt(domicilio)))}</strong></div>`);
