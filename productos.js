@@ -418,7 +418,7 @@ window.DALIAN_PRODUCTOS = [
 /* PROMOS FIJAS: cambia titulo, oferta (escribe el precio donde dice $ ______) o condicion. activa: false la oculta. */
 window.DALIAN_PROMOS = [
   {"titulo": "Dúo de Pareja", "oferta": "Cotiza tu dúo", "condicion": "Elige dos manillas tejidas, una para cada uno. Incluye 2 cajas de regalo.", "imagen": "img/p15.jpg", "activa": true},
-  {"titulo": "Stack de 3", "oferta": "Cotiza tu combinación de tres", "condicion": "Combina colores y estilos a tu gusto. Arma tu propio stack.", "imagen": "img/p22.jpg", "activa": true},
+  {"titulo": "Stack de 3", "oferta": "Cotiza tu combinación de tres", "condicion": "Combina colores y estilos a tu gusto. Arma tu propio stack.", "imagen": "img/catalogo-diciembre/stack-de-3.webp", "activa": true},
   {"titulo": "Combina tu Anillo", "oferta": "Cotiza tu manilla y anillo a juego", "condicion": "Lleva tu manilla favorita con un anillo tejido del mismo estilo.", "imagen": "img/p21.jpg", "activa": true},
   {"titulo": "Set de Regalo", "oferta": "Cotiza tu manilla y topos", "condicion": "El regalo perfecto, listo en caja DALIAN. Tú eliges la manilla y los topos.", "imagen": "img/p08.jpg", "activa": true},
   {"titulo": "Cliente Frecuente", "oferta": "Tu 6.ª compra trae una manilla de regalo", "condicion": "Pide tu tarjeta de sellos: un sello por cada compra. Al completar 5, ¡la sexta trae regalo!", "imagen": "img/p10.jpg", "activa": true},
